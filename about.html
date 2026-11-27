@@ -4,471 +4,153 @@
 <meta charset="UTF-8">
 <title>The VEXA Standard — Execution Systems</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- tsParticles -->
-<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
-
-<style>
-/* =========================
-   BASE
-========================= */
-
-body {
-  margin: 0;
-  font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #0b1c2d;
-  color: #ffffff;
-  overflow-x: hidden;
-}
-
-/* =========================
-   HEADER
-========================= */
-
-header {
-  background-color: #081523;
-  padding: 25px 80px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: relative;
-  z-index: 10;
-}
-
-header img {
-  height: 55px;
-}
-
-nav {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-}
-
-nav a {
-  color: #fff;
-  text-decoration: none;
-  margin-left: 40px;
-  font-weight: 500;
-  transition: opacity 0.2s ease;
-}
-
-nav a:hover {
-  opacity: 0.75;
-}
-
-/* =========================
-   HERO
-========================= */
-
-.hero {
-  padding: 120px 20px 80px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-  min-height: 250px;
-}
-
-/* Particle background */
-#hero-bubbles {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.hero h1 {
-  font-size: 46px;
-  text-shadow: 0 0 15px #1f6fff, 0 0 30px #ff6f1f;
-  position: relative;
-  z-index: 1;
-}
-
-.hero p {
-  font-size: 22px;
-  max-width: 900px;
-  margin: auto;
-  position: relative;
-  z-index: 1;
-  line-height: 1.6;
-}
-
-/* =========================
-   CONTENT SECTION
-========================= */
-
-.section {
-  background-color: rgba(15,36,58,0.9);
-  padding: 80px 20px;
-}
-
-.card {
-  background-color: #081523;
-  padding: 40px;
-  border-radius: 12px;
-  max-width: 950px;
-  margin: auto;
-  box-sizing: border-box;
-}
-
-.card h2 {
-  margin-top: 0;
-  margin-bottom: 20px;
-}
-
-.card p {
-  line-height: 1.7;
-  font-size: 18px;
-}
-
-.card ul {
-  margin-top: 20px;
-  padding-left: 25px;
-}
-
-.card li {
-  margin-bottom: 10px;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-  background-color: #081523;
-  padding: 40px 20px;
-  text-align: center;
-  color: #8fa6bf;
-  font-size: 14px;
-}
-
-footer img {
-  height: 28px;
-  margin-bottom: 10px;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 1000px) {
-  header {
-    padding: 25px 30px;
-  }
-
-  nav a {
-    margin-left: 20px;
-  }
-}
-
-@media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    gap: 20px;
-    padding: 25px 20px;
-  }
-
-  header img {
-    height: 48px;
-  }
-
-  nav {
-    justify-content: center;
-    width: 100%;
-  }
-
-  nav a {
-    margin: 8px 12px;
-    font-size: 14px;
-  }
-
-  .hero {
-    padding: 90px 20px 70px;
-  }
-
-  .hero h1 {
-    font-size: 38px;
-  }
-
-  .hero p {
-    font-size: 19px;
-  }
-
-  .section {
-    padding: 60px 15px;
-  }
-
-  .card {
-    padding: 30px 25px;
-  }
-
-  .card p {
-    font-size: 17px;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero {
-    padding: 75px 18px 60px;
-  }
-
-  .hero h1 {
-    font-size: 32px;
-  }
-
-  .hero p {
-    font-size: 17px;
-  }
-
-  .card {
-    padding: 25px 20px;
-  }
-
-  .card p {
-    font-size: 16px;
-  }
-
-  nav a {
-    margin: 6px 8px;
-    font-size: 13px;
-  }
-}
-</style>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="The VEXA Standard: execution systems and professional training built on discipline, ethics and real skill development.">
+<meta property="og:title" content="The VEXA Standard, Execution Systems">
+<meta property="og:description" content="The VEXA Standard: execution systems and professional training built on discipline, ethics and real skill development.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://achilles013.github.io/VEXA/about.html">
+<meta property="og:image" content="https://achilles013.github.io/VEXA/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- =========================
-     HEADER
-========================= -->
-
-<header>
-  <img src="logo.png" alt="VEXA Logo">
-
-  <nav>
-    <a href="https://achilles013.github.io/vexa-sales-page/index.html">Home</a>
-    <a href="about.html">The VEXA Standard</a>
-    <a href="products.html">Products</a>
-    <a href="trusted-ai-robotics/index.html">VEXA Trusted AI &amp; Robotics</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="VEXA home">
+      <img src="logo.png" alt="VEXA logo">
+      <span>VEXA</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">The VEXA Standard</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="jvzoo.html" class="nav-cta">Get the Blueprint</a>
+    </nav>
+  </div>
 </header>
-
-
-<!-- =========================
-     HERO
-========================= -->
-
-<section class="hero">
-
-  <!-- Particle background -->
-  <div id="hero-bubbles"></div>
-
+<section class="page-hero">
+  <div class="inner">
+  <span class="eyebrow">About VEXA</span>
   <h1>The VEXA Standard</h1>
-
-  <p>
-    Execution systems built for clarity, precision, and real-world application —
-    from beginners learning the fundamentals to professionals operating in
-    high-stakes environments.
-  </p>
-
+  <p class="lead">Execution systems built for clarity, precision, and real-world application, from beginners learning the fundamentals to professionals operating in high-stakes environments.</p>
+  </div>
 </section>
 
+<section class="section" style="padding-top:24px;">
+  <div class="container-narrow">
+    <h2>Built for execution, not theory</h2>
+    <p>VEXA builds execution systems for professionals operating in complex, high-stakes environments where precision determines outcomes.</p>
+    <p>We don't teach theory. We engineer frameworks that move leaders from strategy to execution with clarity, speed, and zero ambiguity.</p>
+  </div>
+</section>
 
-<!-- =========================
-     MAIN CONTENT
-========================= -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>What we build</h3>
+        <p>VEXA develops systems, strategies, and training programs reverse-engineered from real operational contexts, market expansion, enterprise sales execution, organizational scaling, and high-pressure decision-making under board-level scrutiny.</p>
+        <p>These are not academic models or motivational courses. They are structured frameworks designed for immediate deployment in environments where execution failure has material consequences.</p>
+      </div>
+      <div class="card">
+        <h3>Who uses VEXA</h3>
+        <p>Senior leaders and operators across enterprise, private capital, and growth-stage organizations who demand repeatable execution, not improvisation.</p>
+        <p>At the same time, VEXA is intentionally built to support newcomers and beginners who want a structured, ethical, and practical entry point into professional execution frameworks, without hype, shortcuts, or unrealistic promises.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="section">
-
-  <div class="card">
-
-    <p>
-      <strong>
-        VEXA builds execution systems for professionals operating in complex,
-        high-stakes environments where precision determines outcomes.
-      </strong>
-    </p>
-
-    <p>
-      We don’t teach theory. We engineer frameworks that move leaders from
-      strategy to execution with clarity, speed, and zero ambiguity.
-    </p>
-
-    <h2>What We Build</h2>
-
-    <p>
-      VEXA develops systems, strategies, and training programs reverse-engineered
-      from real operational contexts—market expansion, enterprise sales execution,
-      organizational scaling, and high-pressure decision-making under board-level scrutiny.
-    </p>
-
-    <p>
-      These are not academic models or motivational courses. They are structured
-      frameworks designed for immediate deployment in environments where execution
-      failure has material consequences.
-    </p>
-
-    <h2>Who Uses VEXA</h2>
-
-    <p>
-      Senior leaders and operators across enterprise, private capital, and growth-stage
-      organizations who demand repeatable execution—not improvisation.
-    </p>
-
-    <p>
-      Our frameworks are applied by professionals responsible for complex pipelines,
-      cross-border expansion initiatives, and operations within highly regulated
-      industries—where the margin for error is measured in basis points, not percentages.
-    </p>
-
-    <p>
-      At the same time, VEXA is intentionally built to support newcomers and beginners
-      who want a structured, ethical, and practical entry point into professional
-      execution frameworks—without hype, shortcuts, or unrealistic promises.
-    </p>
-
-    <h2>The VEXA Standard</h2>
-
-    <ul>
-      <li>Designed for complexity (not simplification)</li>
-      <li>Built for scale and repeatability (not one-off wins)</li>
-      <li>Focused on execution (not inspiration)</li>
-      <li>Optimized for Western markets (North America and Europe)</li>
-    </ul>
-
-    <p>
-      Digital delivery. Immediate access. Continuous refinement.
-    </p>
-
-    <p>
-      Built for professionals—and future professionals—who understand that
-      operational excellence isn’t optional. It’s the baseline.
-    </p>
-
+  <div class="container-narrow">
+    <div class="section-head">
+      <span class="kicker">Principles</span>
+      <h2>The standard we hold</h2>
+    </div>
+    <div class="card">
+      <ul class="checklist">
+        <li>Designed for complexity (not simplification)</li>
+        <li>Built for scale and repeatability (not one-off wins)</li>
+        <li>Focused on execution (not inspiration)</li>
+        <li>Optimized for Western markets (North America and Europe)</li>
+      </ul>
+    </div>
+    <div class="pull-quote">Operational excellence isn't optional. It's the baseline.</div>
+    <p>Digital delivery. Immediate access. Continuous refinement. Built for professionals, and future professionals.</p>
+    <div class="cta-row" style="justify-content:flex-start;margin-top:30px;">
+      <a href="products.html" class="btn btn-primary">View Products</a>
+      <a href="contact.html" class="btn btn-ghost">Contact Us</a>
+    </div>
   </div>
-
 </section>
-
-
-<!-- =========================
-     FOOTER
-========================= -->
-
-<footer>
-
-  <img src="logo.png" alt="VEXA Logo">
-
-  <div>
-    © 2026 VEXA. All rights reserved.
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="VEXA logo">
+        <p>Execution systems and professional training built on discipline, ethics and real skill development.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="jvzoo.html">High-Ticket Closer Blueprint</a>
+        <a href="ai-income-machine.html">AI Income Machine</a>
+        <a href="vexa-2026-ai-execution-vault.html">2026 AI Execution Vault</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">The VEXA Standard</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Member Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Earnings Disclaimer</a>
+        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};location.reload();return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-bar">© 2026 VEXA. All rights reserved.</div>
   </div>
-
 </footer>
-
-
-<!-- =========================
-     PARTICLE SYSTEM
-========================= -->
-
+<!-- VEXA cookie consent + consent-gated analytics -->
+<div id="vexa-consent" role="dialog" aria-live="polite">
+  This site uses cookies for analytics only, and only with your consent. Read our
+  <a href="privacy.html">Privacy Policy</a>.<br>
+  <button id="vexa-consent-accept">Accept</button>
+  <button id="vexa-consent-decline">Decline</button>
+</div>
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-
-  if (typeof tsParticles === "undefined") {
-    console.warn("VEXA: tsParticles failed to load.");
-    return;
+(function () {
+  var KEY = 'vexa_cookie_consent';
+  var banner = document.getElementById('vexa-consent');
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return 'accepted'; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadAnalytics() {
+    if (window.__vexaGaLoaded) return; window.__vexaGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3D9J7PN0HL';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-3D9J7PN0HL', { anonymize_ip: true });
   }
-
-  tsParticles.load("hero-bubbles", {
-    fullScreen: {
-      enable: false
-    },
-
-    background: {
-      color: {
-        value: "transparent"
-      }
-    },
-
-    fpsLimit: 60,
-
-    particles: {
-      number: {
-        value: 45,
-        density: {
-          enable: true,
-          area: 900
-        }
-      },
-
-      color: {
-        value: [
-          "#1f6fff",
-          "#ff6f1f",
-          "#4d8dff"
-        ]
-      },
-
-      opacity: {
-        value: 0.35,
-        random: true
-      },
-
-      size: {
-        value: {
-          min: 1,
-          max: 4
-        },
-        random: true
-      },
-
-      move: {
-        enable: true,
-        speed: 0.7,
-        direction: "none",
-        random: true,
-        straight: false,
-        outModes: {
-          default: "out"
-        }
-      },
-
-      links: {
-        enable: true,
-        distance: 130,
-        color: "#1f6fff",
-        opacity: 0.12,
-        width: 1
-      }
-    },
-
-    interactivity: {
-      detectsOn: "canvas",
-
-      events: {
-        onHover: {
-          enable: true,
-          mode: "grab"
-        },
-
-        resize: true
-      },
-
-      modes: {
-        grab: {
-          distance: 150,
-          links: {
-            opacity: 0.25
-          }
-        }
-      }
-    },
-
-    detectRetina: true
+  var c = stored();
+  if (c === 'accepted') { loadAnalytics(); }
+  else if (c !== 'declined') { banner.style.display = 'block'; }
+  document.getElementById('vexa-consent-accept').addEventListener('click', function () {
+    save('accepted'); banner.style.display = 'none'; loadAnalytics();
   });
-
-});
+  document.getElementById('vexa-consent-decline').addEventListener('click', function () {
+    save('declined'); banner.style.display = 'none';
+  });
+})();
 </script>
-
 </body>
 </html>
