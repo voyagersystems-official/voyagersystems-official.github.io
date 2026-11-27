@@ -1,215 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>VEXA — Products</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background-color: #0b1c2d;
-      color: #ffffff;
-    }
-
-    header {
-      background-color: #081523;
-      padding: 25px 80px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    header img { height: 55px; }
-
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-left: 40px;
-      font-weight: 500;
-    }
-
-    nav a:hover { color: #ff6f1f; }
-
-    .page {
-      padding: 90px 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    h1 {
-      font-size: 42px;
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .subtitle {
-      text-align: center;
-      font-size: 20px;
-      color: #cfd8e3;
-      max-width: 800px;
-      margin: 0 auto 70px;
-      line-height: 1.6;
-    }
-
-    .product-card {
-      background-color: #081523;
-      border-radius: 12px;
-      padding: 40px;
-      margin-bottom: 40px;
-      box-shadow: 0 0 35px rgba(0,0,0,.4);
-    }
-
-    .product-card h2 {
-      color: #ff6f1f;
-      margin-top: 0;
-      font-size: 28px;
-    }
-
-    .product-card p {
-      font-size: 18px;
-      color: #cfd8e3;
-      line-height: 1.7;
-    }
-
-    .product-meta {
-      margin-top: 20px;
-      font-size: 16px;
-      color: #8fa6bf;
-    }
-
-    .product-actions {
-      margin-top: 30px;
-    }
-
-    .product-actions a {
-      display: inline-block;
-      padding: 14px 28px;
-      border-radius: 8px;
-      background-color: #ff6f1f;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .product-actions a:hover {
-      background-color: #ff8a3d;
-    }
-
-    footer {
-      background-color: #081523;
-      padding: 40px 20px;
-      text-align: center;
-      color: #8fa6bf;
-      font-size: 14px;
-      margin-top: 80px;
-    }
-
-    @media(max-width:600px){
-      header { padding: 20px; }
-      nav a { margin-left: 15px; }
-      h1 { font-size: 30px; }
-      .subtitle, .product-card p { font-size: 16px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<title>VEXA, Products</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Explore VEXA professional training products: high-ticket sales blueprints and AI execution systems.">
+<meta property="og:title" content="VEXA, Products">
+<meta property="og:description" content="Explore VEXA professional training products: high-ticket sales blueprints and AI execution systems.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://achilles013.github.io/VEXA/products.html">
+<meta property="og:image" content="https://achilles013.github.io/VEXA/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-  <img src="logo.png" alt="VEXA Logo">
-  
-  <nav>
-    <a href="https://achilles013.github.io/vexa-sales-page/index.html">Home</a>
-    <a href="about.html">The VEXA Standard</a>
-    <a href="products.html">Products</a>
-    <a href="trusted-ai-robotics/index.html">VEXA Trusted AI & Robotics</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="VEXA home">
+      <img src="logo.png" alt="VEXA logo">
+      <span>VEXA</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">The VEXA Standard</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="jvzoo.html" class="nav-cta">Get the Blueprint</a>
+    </nav>
+  </div>
 </header>
-
-<section class="page">
-
+<section class="page-hero">
+  <div class="inner">
+  <span class="eyebrow">The Catalog</span>
   <h1>VEXA Products</h1>
-
-  <div class="subtitle">
-    Structured execution systems designed for professionals operating
-    in complex, high-stakes environments.  
-    Built for clarity, repeatability, and real-world deployment.
+  <p class="lead">Structured execution systems designed for professionals operating in complex, high-stakes environments. Built for clarity, repeatability, and real-world deployment.</p>
   </div>
-
-  <!-- PRODUCT 1 -->
-  <div class="product-card">
-    <h2>VEXA 2026 AI Execution Vault</h2>
-
-    <p>
-      A professional execution framework that institutionalizes how organizations
-      use artificial intelligence across strategy, revenue, and operations.
-      Designed to replace ad-hoc prompting with governed, auditable architectures.
-    </p>
-
-    <div class="product-meta">
-      Format: Digital PDF<br>
-      Delivery: Immediate access<br>
-      License: Single-entity internal use
-    </div>
-
-    <div class="product-actions">
-      <a href="vexa-2026-ai-execution-vault.html">
-        View Product
-      </a>
-    </div>
-  </div>
-
-  <!-- PRODUCT 2 -->
-  <div class="product-card">
-    <h2>VEXA High-Ticket Closer Blueprint</h2>
-
-    <p>
-      A structured, ethical training system designed to teach how high-ticket
-      sales work in real business environments — without pressure tactics,
-      scripts, or unrealistic promises.
-    </p>
-
-    <div class="product-meta">
-      Format: Digital PDF<br>
-      Audience: Beginners &amp; transitioning professionals
-    </div>
-
-    <div class="product-actions">
-      <a href="index.html">
-        View Product
-      </a>
-    </div>
-  </div>
-
- <!-- PRODUCT 3 -->
-<div class="product-card">
-  <h2>AI INCOME MACHINE: The 2026 No-BS Blueprint</h2>
-
-  <p>
-    A complete step-by-step system for making $500–$2,000/month
-    using free AI tools — built for beginners with zero experience,
-    zero tech skills, and zero startup capital.
-  </p>
-
-  <div class="product-meta">
-    Format: Digital PDF<br>
-    Delivery: Immediate access<br>
-    Audience: Beginners &amp; transitioning professionals
-  </div>
-
-  <div class="product-actions">
-    <a href="ai-income-machine.html">View Product</a>
-  </div>
-</div>
 </section>
 
-<footer>
-  <img src="logo.png" alt="VEXA Logo">
-  <div>© 2026 VEXA. All rights reserved.</div>
-</footer>
+<section class="section" style="padding-top:24px;">
+  <div class="container">
+    <div class="grid grid-3">
+      <div class="card product-card">
+        <img class="cover" src="cover-blueprint.png" alt="High-Ticket Closer Blueprint PDF cover">
+        <span class="tag">Flagship Training</span>
+        <h3>High-Ticket Closer Blueprint</h3>
+        <p>A structured, ethical training system that teaches how high-ticket sales work in real business environments, without pressure tactics, scripts, or unrealistic promises.</p>
+        <div class="p-price">$197</div>
+        <div class="p-note">One-time payment</div>
+        <ul class="product-meta">
+          <li><strong>Format:</strong> Digital PDF</li>
+          <li><strong>Audience:</strong> Beginners &amp; transitioning professionals</li>
+        </ul>
+        <a href="index.html" class="btn btn-ghost">View Product</a>
+      </div>
+      <div class="card product-card">
+        <img class="cover" src="cover-ai-income-machine.png" alt="AI Income Machine PDF cover">
+        <span class="tag">Starter System</span>
+        <h3>AI Income Machine</h3>
+        <p>The 2026 no-BS blueprint: a step-by-step system for making $500–$2,000/month using free AI tools, built for beginners with zero experience and zero startup capital.</p>
+        <div class="p-price">$25</div>
+        <div class="p-note">One-time payment</div>
+        <ul class="product-meta">
+          <li><strong>Format:</strong> Digital PDF</li>
+          <li><strong>Delivery:</strong> Immediate access</li>
+        </ul>
+        <div class="micro">Income figures are illustrative examples, not guarantees. See the <a href="disclaimer.html">Earnings Disclaimer</a>.</div>
+        <a href="ai-income-machine.html" class="btn btn-ghost">View Product</a>
+      </div>
+      <div class="card product-card">
+        <img class="cover" src="cover-execution-vault.png" alt="2026 AI Execution Vault PDF cover">
+        <span class="tag">Enterprise</span>
+        <h3>2026 AI Execution Vault</h3>
+        <p>A professional execution framework that institutionalizes how organizations use AI across strategy, revenue, and operations, replacing ad-hoc prompting with governed, auditable architectures.</p>
+        <div class="p-price">$499</div>
+        <div class="p-note">One-time payment</div>
+        <ul class="product-meta">
+          <li><strong>Format:</strong> Digital PDF</li>
+          <li><strong>License:</strong> Single-entity internal use</li>
+        </ul>
+        <a href="vexa-2026-ai-execution-vault.html" class="btn btn-ghost">View Product</a>
+      </div>
+    </div>
+  </div>
+</section>
 
+<section class="section section-alt" style="padding:64px 0;">
+  <div class="container-narrow text-center">
+    <h2>Not sure where to start?</h2>
+    <p style="max-width:540px;margin:0 auto 30px;">The High-Ticket Closer Blueprint is our flagship for beginners entering professional sales.</p>
+    <a href="jvzoo.html" class="btn btn-primary">Get the Blueprint · $197</a>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="VEXA logo">
+        <p>Execution systems and professional training built on discipline, ethics and real skill development.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="jvzoo.html">High-Ticket Closer Blueprint</a>
+        <a href="ai-income-machine.html">AI Income Machine</a>
+        <a href="vexa-2026-ai-execution-vault.html">2026 AI Execution Vault</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">The VEXA Standard</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Member Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Earnings Disclaimer</a>
+        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};location.reload();return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-bar">© 2026 VEXA. All rights reserved.</div>
+  </div>
+</footer>
+<!-- VEXA cookie consent + consent-gated analytics -->
+<div id="vexa-consent" role="dialog" aria-live="polite">
+  This site uses cookies for analytics only, and only with your consent. Read our
+  <a href="privacy.html">Privacy Policy</a>.<br>
+  <button id="vexa-consent-accept">Accept</button>
+  <button id="vexa-consent-decline">Decline</button>
+</div>
+<script>
+(function () {
+  var KEY = 'vexa_cookie_consent';
+  var banner = document.getElementById('vexa-consent');
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return 'accepted'; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadAnalytics() {
+    if (window.__vexaGaLoaded) return; window.__vexaGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3D9J7PN0HL';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-3D9J7PN0HL', { anonymize_ip: true });
+  }
+  var c = stored();
+  if (c === 'accepted') { loadAnalytics(); }
+  else if (c !== 'declined') { banner.style.display = 'block'; }
+  document.getElementById('vexa-consent-accept').addEventListener('click', function () {
+    save('accepted'); banner.style.display = 'none'; loadAnalytics();
+  });
+  document.getElementById('vexa-consent-decline').addEventListener('click', function () {
+    save('declined'); banner.style.display = 'none';
+  });
+})();
+</script>
 </body>
 </html>
