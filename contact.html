@@ -1,288 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Contact VEXA</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background-color: #0b1c2d;
-      color: #ffffff;
-      overflow-x: hidden;
-    }
-
-    header {
-      background-color: #081523;
-      padding: 25px 80px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: relative;
-      z-index: 10;
-    }
-
-    header img {
-      height: 55px;
-    }
-
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-left: 40px;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: #ff6f1f;
-    }
-
-    .section {
-      padding: 100px 20px;
-      background-color: rgba(15,36,58,0.95);
-    }
-
-    .card {
-      max-width: 720px;
-      margin: auto;
-      background-color: #081523;
-      padding: 55px;
-      border-radius: 14px;
-      box-shadow: 0 0 40px rgba(0,0,0,.45);
-    }
-
-    h1 {
-      color: #ff6f1f;
-      font-size: 36px;
-      text-align: center;
-      margin-bottom: 10px;
-    }
-
-    p.subtitle {
-      text-align: center;
-      color: #cfd8e3;
-      font-size: 18px;
-      margin-bottom: 40px;
-    }
-
-    form {
-      display: grid;
-      gap: 18px;
-    }
-
-    .row {
-      display: flex;
-      gap: 15px;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 14px;
-      border-radius: 8px;
-      border: none;
-      background-color: #0b1c2d;
-      color: #fff;
-      font-size: 16px;
-      box-sizing: border-box;
-    }
-
-    input::placeholder, textarea::placeholder {
-      color: #8fa6bf;
-    }
-
-    textarea {
-      resize: vertical;
-      min-height: 140px;
-    }
-
-    .human-check {
-      background-color: #0b1c2d;
-      padding: 15px;
-      border-radius: 8px;
-      font-size: 15px;
-      color: #cfd8e3;
-    }
-
-    button {
-      margin-top: 10px;
-      padding: 16px;
-      font-size: 18px;
-      font-weight: 600;
-      border-radius: 10px;
-      border: none;
-      cursor: pointer;
-      background: linear-gradient(135deg,#ff6f1f,#1f6fff);
-      color: #fff;
-      box-shadow: 0 0 25px rgba(31,111,255,.5);
-      transition: transform .3s, box-shadow .3s;
-    }
-
-    button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 35px rgba(255,111,31,.6);
-    }
-
-    button:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-
-    .success-message {
-      display: none;
-      margin-top: 25px;
-      padding: 20px;
-      background-color: rgba(31,111,255,.15);
-      border-left: 4px solid #1f6fff;
-      border-radius: 8px;
-      color: #cfd8e3;
-      font-size: 16px;
-      text-align: center;
-    }
-
-    .error-message {
-      display: none;
-      margin-top: 25px;
-      padding: 20px;
-      background-color: rgba(255,111,31,.15);
-      border-left: 4px solid #ff6f1f;
-      border-radius: 8px;
-      color: #cfd8e3;
-      font-size: 16px;
-      text-align: center;
-    }
-
-    footer {
-      background-color: #081523;
-      padding: 40px 20px;
-      text-align: center;
-      color: #8fa6bf;
-      font-size: 14px;
-    }
-
-    footer img {
-      height: 40px;
-      margin-bottom: 10px;
-    }
-
-    @media(max-width:600px){
-      header {
-        padding: 20px;
-      }
-
-      nav a {
-        margin-left: 15px;
-      }
-
-      .row {
-        flex-direction: column;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Contact VEXA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Contact VEXA: professional inquiries about training products and partnerships.">
+<meta property="og:title" content="Contact VEXA">
+<meta property="og:description" content="Contact VEXA: professional inquiries about training products and partnerships.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://achilles013.github.io/VEXA/contact.html">
+<meta property="og:image" content="https://achilles013.github.io/VEXA/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-  <img src="logo.png" alt="VEXA Logo">
-  <nav>
-    <a href="/vexa-sales-page/">Home</a>
-    <a href="products.html">Products</a>
-    <a href="/vexa-sales-page/about.html">The VEXA Standard</a>
-    <a href="trusted-ai-robotics/index.html">VEXA Trusted AI & Robotics</a>
-    <a href="/vexa-sales-page/contact.html">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="VEXA home">
+      <img src="logo.png" alt="VEXA logo">
+      <span>VEXA</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">The VEXA Standard</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="jvzoo.html" class="nav-cta">Get the Blueprint</a>
+    </nav>
+  </div>
 </header>
-
-<section class="section">
-  <div class="card">
-    <h1>Contact VEXA</h1>
-    <p class="subtitle">Professional inquiries only. We respond clearly, ethically, and directly.</p>
-
-    <form id="contactForm" action="https://formspree.io/f/xojnagvq" method="POST">
-
-      <div class="row">
-        <input type="text" name="firstName" id="firstName" placeholder="First Name *" required>
-        <input type="text" name="lastName" id="lastName" placeholder="Last Name *" required>
-      </div>
-
-      <input type="email" name="email" id="email" placeholder="Email Address *" required>
-      <input type="tel" name="phone" id="phone" placeholder="Phone Number (optional)">
-      <textarea name="message" id="message" placeholder="Your message *" required></textarea>
-
-      <div class="human-check">
-        Human verification: What is <strong>4 + 5</strong>?
-      </div>
-      <input type="number" name="humanAnswer" id="humanAnswer" placeholder="Your answer *" required>
-
-      <button type="submit" id="submitBtn">Submit Message</button>
-    </form>
-
-    <div class="success-message" id="successMessage">
-      ✅ Thank you. We've received your message and will get back to you shortly.
-    </div>
-
-    <div class="error-message" id="errorMessage">
-      ❌ Human verification failed. Please answer correctly (4 + 5 = 9).
-    </div>
-
+<section class="page-hero">
+  <div class="inner">
+  <span class="eyebrow">Contact</span>
+  <h1>Contact VEXA</h1>
+  <p class="lead">Professional inquiries only. We respond clearly, ethically, and directly.</p>
   </div>
 </section>
 
-<footer>
-  <img src="logo.png" alt="VEXA Logo">
-  <div>© 2026 VEXA. All rights reserved.</div>
-</footer>
+<section class="section" style="padding-top:24px;">
+  <div class="container">
+    <div class="card form-card">
+      <form id="contactForm" action="https://formspree.io/f/xojnagvq" method="POST">
+        <div class="form-row">
+          <input type="text" name="firstName" id="firstName" placeholder="First Name *" required autocomplete="given-name">
+          <input type="text" name="lastName" id="lastName" placeholder="Last Name *" required autocomplete="family-name">
+        </div>
+        <input type="email" name="email" id="email" placeholder="Email Address *" required autocomplete="email">
+        <input type="tel" name="phone" id="phone" placeholder="Phone Number (optional)" autocomplete="tel">
+        <textarea name="message" id="message" placeholder="Your message *" required></textarea>
+        <p class="form-note">Human verification: what is <strong>4 + 5</strong>?</p>
+        <input type="number" name="humanAnswer" id="humanAnswer" placeholder="Your answer *" required>
+        <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%;margin-top:14px;">Submit Message</button>
+      </form>
+      <div class="alert alert-ok" id="successMessage">Thank you. We've received your message and will get back to you shortly.</div>
+      <div class="alert alert-err" id="errorMessage">Human verification failed. Please answer correctly (4 + 5 = 9).</div>
+      <p class="form-note" style="margin-top:18px;">Your message is delivered through Formspree. See our <a href="privacy.html">Privacy Policy</a> for how your data is handled.</p>
+    </div>
+  </div>
+</section>
 
 <script>
   document.getElementById("contactForm").addEventListener("submit", function(e){
     e.preventDefault();
-
-    // Check human verification
-    const humanAnswer = parseInt(document.getElementById("humanAnswer").value);
-    if(humanAnswer !== 9){
+    var humanAnswer = parseInt(document.getElementById("humanAnswer").value);
+    if (humanAnswer !== 9) {
       document.getElementById("errorMessage").style.display = "block";
       document.getElementById("successMessage").style.display = "none";
       return;
     }
-
-    // Hide error message if validation passes
     document.getElementById("errorMessage").style.display = "none";
-
-    // Disable submit button
-    const submitBtn = document.getElementById("submitBtn");
+    var submitBtn = document.getElementById("submitBtn");
     submitBtn.disabled = true;
     submitBtn.textContent = "Sending...";
-
-    // Submit form using fetch
-    const formData = new FormData(this);
-    
-    fetch(this.action, {
-      method: 'POST',
-      body: formData,
-      headers: {
-        'Accept': 'application/json'
-      }
-    })
-    .then(response => {
-      if(response.ok){
+    fetch(this.action, { method: 'POST', body: new FormData(this), headers: { 'Accept': 'application/json' } })
+    .then(function(response){
+      if (response.ok) {
         document.getElementById("contactForm").reset();
         document.getElementById("successMessage").style.display = "block";
         submitBtn.textContent = "Submit Message";
-      } else {
-        throw new Error('Form submission failed');
-      }
+        submitBtn.disabled = false;
+      } else { throw new Error('Form submission failed'); }
     })
-    .catch(error => {
+    .catch(function(){
       alert("There was an error sending your message. Please try again later.");
       submitBtn.textContent = "Submit Message";
-    })
-    .finally(() => {
       submitBtn.disabled = false;
     });
   });
 </script>
-
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="VEXA logo">
+        <p>Execution systems and professional training built on discipline, ethics and real skill development.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="jvzoo.html">High-Ticket Closer Blueprint</a>
+        <a href="ai-income-machine.html">AI Income Machine</a>
+        <a href="vexa-2026-ai-execution-vault.html">2026 AI Execution Vault</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">The VEXA Standard</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Member Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Earnings Disclaimer</a>
+        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};location.reload();return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-bar">© 2026 VEXA. All rights reserved.</div>
+  </div>
+</footer>
+<!-- VEXA cookie consent + consent-gated analytics -->
+<div id="vexa-consent" role="dialog" aria-live="polite">
+  This site uses cookies for analytics only, and only with your consent. Read our
+  <a href="privacy.html">Privacy Policy</a>.<br>
+  <button id="vexa-consent-accept">Accept</button>
+  <button id="vexa-consent-decline">Decline</button>
+</div>
+<script>
+(function () {
+  var KEY = 'vexa_cookie_consent';
+  var banner = document.getElementById('vexa-consent');
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return 'accepted'; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadAnalytics() {
+    if (window.__vexaGaLoaded) return; window.__vexaGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3D9J7PN0HL';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-3D9J7PN0HL', { anonymize_ip: true });
+  }
+  var c = stored();
+  if (c === 'accepted') { loadAnalytics(); }
+  else if (c !== 'declined') { banner.style.display = 'block'; }
+  document.getElementById('vexa-consent-accept').addEventListener('click', function () {
+    save('accepted'); banner.style.display = 'none'; loadAnalytics();
+  });
+  document.getElementById('vexa-consent-decline').addEventListener('click', function () {
+    save('declined'); banner.style.display = 'none';
+  });
+})();
+</script>
 </body>
 </html>
