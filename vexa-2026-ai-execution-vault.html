@@ -4,283 +4,200 @@
 <meta charset="UTF-8">
 <title>VEXA — 2026 AI Execution Vault</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- tsparticles -->
-<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
-
-<style>
-body {
-  margin: 0;
-  font-family: "Segoe UI", Arial, sans-serif;
-  background-color: #0b1c2d;
-  color: #ffffff;
-  overflow-x: hidden;
-}
-header {
-  background-color: #081523;
-  padding: 25px 80px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: relative;
-  z-index: 10;
-}
-header img { height: 55px; }
-nav a {
-  color: #ffffff;
-  text-decoration: none;
-  margin-left: 40px;
-  font-weight: 500;
-}
-nav a:hover { color: #ff6f1f; }
-
-/* HERO */
-.hero {
-  position: relative;
-  padding: 120px 20px 80px;
-  text-align: center;
-}
-#hero-bubbles {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-.hero h1 {
-  font-size: 48px;
-  text-shadow: 0 0 15px #1f6fff, 0 0 30px #ff6f1f;
-  position: relative;
-  z-index: 1;
-}
-.hero p {
-  font-size: 22px;
-  max-width: 900px;
-  margin: auto;
-  color: #cfd8e3;
-  position: relative;
-  z-index: 1;
-  line-height: 1.6;
-}
-.series-label {
-  color: #ff6f1f;
-  font-weight: 600;
-  margin: 25px 0 40px;
-  position: relative;
-  z-index: 1;
-}
-.buttons {
-  position: relative;
-  z-index: 5;
-  margin-top: 30px;
-}
-.buttons img {
-  border-radius: 12px;
-  box-shadow: 0 0 25px #1f6fff;
-  transition: transform .3s, box-shadow .3s;
-}
-.buttons img:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 40px #1f6fff, 0 0 20px #ff6f1f inset;
-}
-
-/* CONTENT */
-.section {
-  background-color: rgba(15,36,58,0.95);
-  padding: 90px 20px;
-}
-.card {
-  background-color: #081523;
-  max-width: 900px;
-  margin: auto;
-  padding: 50px;
-  border-radius: 12px;
-  box-shadow: 0 0 40px rgba(0,0,0,.4);
-}
-h2 {
-  color: #ff6f1f;
-  font-size: 34px;
-  margin-top: 40px;
-  margin-bottom: 20px;
-}
-h2:first-of-type {
-  margin-top: 0;
-}
-p {
-  font-size: 18px;
-  color: #cfd8e3;
-  line-height: 1.7;
-  margin-bottom: 20px;
-}
-ul {
-  list-style: none;
-  padding: 0;
-}
-ul li {
-  margin-bottom: 12px;
-  font-size: 18px;
-  color: #cfd8e3;
-  padding-left: 25px;
-  position: relative;
-}
-ul li::before {
-  content: "•";
-  color: #ff6f1f;
-  position: absolute;
-  left: 0;
-  font-size: 20px;
-  top: -2px;
-}
-.price-highlight {
-  font-weight: bold;
-  color: #fff;
-  font-size: 1.1em;
-}
-.disclaimer-box {
-  border-top: 1px solid #334;
-  padding-top: 30px;
-  margin-top: 40px;
-}
-.disclaimer-box p {
-  font-size: 16px; /* Slightly smaller for readability of long text but still legible */
-  color: #8fa6bf;
-  line-height: 1.6;
-}
-
-/* FOOTER */
-footer {
-  background-color: #081523;
-  padding: 40px 20px;
-  text-align: center;
-  color: #8fa6bf;
-  font-size: 14px;
-}
-footer img {
-  height: 40px;
-  margin-bottom: 10px;
-}
-
-@media(max-width:600px){
-  header { padding: 20px; }
-  nav a { margin-left: 15px; }
-  .hero h1 { font-size: 32px; }
-  .hero p, ul li { font-size: 16px; }
-  .card { padding: 30px 20px; }
-}
-</style>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="VEXA 2026 AI Execution Vault: governed AI execution systems for enterprises, operations, and revenue teams.">
+<meta property="og:title" content="VEXA, 2026 AI Execution Vault">
+<meta property="og:description" content="VEXA 2026 AI Execution Vault: governed AI execution systems for enterprises, operations, and revenue teams.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://achilles013.github.io/VEXA/vexa-2026-ai-execution-vault.html">
+<meta property="og:image" content="https://achilles013.github.io/VEXA/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-  <img src="logo.png" alt="VEXA Logo">
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
-    <a href="about.html">The VEXA Standard</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="VEXA home">
+      <img src="logo.png" alt="VEXA logo">
+      <span>VEXA</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">The VEXA Standard</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="jvzoo.html" class="nav-cta">Get the Blueprint</a>
+    </nav>
+  </div>
 </header>
-
-<!-- HERO -->
-<section class="hero">
-  <div id="hero-bubbles"></div>
-
-  <h1>VEXA 2026 AI Execution Vault</h1>
-
-  <p>
-    Built for enterprises and operations teams who want to transform AI from a chaotic productivity tool into a governed, systemic infrastructure — without improvisation, inconsistency, or operational risk.
-  </p>
-
-  <div class="series-label">VEXA OPERATIONAL INFRASTRUCTURE</div>
-
-  <div class="buttons">
-    <!-- JVZoo Button Added -->
-    <a href="https://www.jvzoo.com/b/0/433999/1"><img src="https://i.jvzoo.com/0/433999/1" alt="VEXA AI Execution Vault" border="0" /></a>
+<section class="page-hero">
+  <div class="inner">
+  <span class="eyebrow">VEXA Operational Infrastructure</span>
+  <h1>2026 AI Execution Vault</h1>
+  <p class="lead">Built for enterprises and operations teams who want to transform AI from a chaotic productivity tool into governed, systemic infrastructure, without improvisation, inconsistency, or operational risk.</p>
   </div>
 </section>
 
-<!-- PRODUCT CONTENT -->
-<section class="section">
-  <div class="card">
-
-    <h2>What This Vault Helps You Achieve</h2>
-    <ul>
-      <li>How to transition from ad-hoc prompting to institutionalized "Prompt Architecture"</li>
-      <li>The difference between AI usage and true Systemic Autonomy</li>
-      <li>How to enforce Repeatability, Auditability, and Accountability in every AI output</li>
-      <li>Standardizing decision logic across Strategy, Revenue, and Operations</li>
-      <li>Implementing the VEXA Quality Control (QC) Loop for zero-defect execution</li>
-      <li>Identifying and mitigating the "Operational Risk of Improvisation"</li>
-      <li>Deploying a 3-phase Strategic Rollout framework for immediate adoption</li>
-    </ul>
-
-    <h2>What’s Included</h2>
-    <ul>
-      <li>40-page high-resolution PDF operational manual</li>
-      <li>30 vetted, executable prompt architectures (Strategic, Revenue, Operational)</li>
-      <li>3-column grid layouts designed for executive clarity</li>
-      <li>"Validation Stamp" aesthetic for internal asset verification</li>
-      <li>Failure Conditions & Deployment Notes for every architecture</li>
-      <li>Strategic Rollout Framework (Pilot, Departmental, Governance phases)</li>
-      <li>Version Control protocols to prevent prompt drift</li>
-      <li>Licensing for Single-Entity, Internal Organizational Use</li>
-    </ul>
-
-    <h2>Who This Is For</h2>
-    <ul>
-      <li>Enterprise leaders and C-Suite executives scaling AI initiatives</li>
-      <li>Operations teams seeking to standardize workflows</li>
-      <li>Revenue organizations looking to remove variance from sales execution</li>
-      <li>Strategy consultants and internal analysts</li>
-      <li>Organizations prioritizing governance, compliance, and auditability</li>
-    </ul>
-
-    <h2>Who This Is NOT For</h2>
-    <ul>
-      <li>Individuals looking for casual "list of prompts"</li>
-      <li>Hobbyists or casual AI users</li>
-      <li>Teams unwilling to implement strict operational discipline</li>
-      <li>Organizations prioritizing speed over structural integrity</li>
-    </ul>
-
-    <h2>Important Purchase Information</h2>
-
-    <p>
-      <strong>Price:</strong> <span class="price-highlight">$499.00</span> — One-time payment.<br>
-      <strong>Format:</strong> Digital Download (PDF).
-    </p>
-
-    <p>
-      <strong>Non-Refundable Purchase:</strong><br>
-      I understand and agree that this purchase is non-refundable. I expressly request and consent to the immediate delivery of the digital content and/or services upon purchase, and acknowledge that by downloading or accessing the product, I waive my right of withdrawal under EU Directive 2011/83/EU.
-    </p>
-
-    <div class="disclaimer-box">
-      <p>
-        <strong>Disclaimer:</strong> Please note that this product does not provide any guarantee of income or success. The results achieved by the product owner or any other individuals mentioned are not indicative of future success or earnings. This website is not affiliated with FaceBook or any of its associated entities. Once you navigate away from FaceBook, the responsibility for the content and its usage lies solely with the user. All content on this website, including but not limited to text, images, and multimedia, is protected by copyright law and the Digital Millennium Copyright Act. Unauthorized copying, duplication, modification, or theft, whether intentional or unintentional, is strictly prohibited. Violators will be prosecuted to the fullest extent of the law.
-      </p>
-      <p>
-        We want to clarify that JVZoo serves as the retailer for the products featured on this site. JVZoo® is a registered trademark of BBC Systems Inc., a Florida corporation located at 1809 E. Broadway Street, Suite 125, Oviedo, FL 32765, USA, and is used with permission. The role of JVZoo as a retailer does not constitute an endorsement, approval, or review of these products or any claims, statements, or opinions used in their promotion.
-      </p>
+<section class="section" style="padding-top:24px;">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Outcomes</span>
+      <h2>What this vault helps you achieve</h2>
     </div>
-
+    <div class="grid grid-3">
+      <div class="card"><span class="num">01</span><h3>Prompt architecture</h3><p>Transition from ad-hoc prompting to institutionalized, governed prompt architecture.</p></div>
+      <div class="card"><span class="num">02</span><h3>Systemic autonomy</h3><p>Understand the difference between AI usage and true systemic autonomy.</p></div>
+      <div class="card"><span class="num">03</span><h3>Accountability</h3><p>Enforce repeatability, auditability, and accountability in every AI output.</p></div>
+      <div class="card"><span class="num">04</span><h3>Standardized logic</h3><p>Standardize decision logic across strategy, revenue, and operations.</p></div>
+      <div class="card"><span class="num">05</span><h3>QC loop</h3><p>Implement the VEXA Quality Control loop for zero-defect execution.</p></div>
+      <div class="card"><span class="num">06</span><h3>3-phase rollout</h3><p>Deploy a strategic rollout framework, pilot, departmental, governance, for immediate adoption.</p></div>
+    </div>
   </div>
 </section>
 
-<footer>
-  <img src="logo.png" alt="VEXA Logo">
-  <div>© 2026 VEXA. All rights reserved.</div>
+<section class="section section-alt">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="kicker">What's Included</span>
+        <h2>An operational manual, not a prompt list</h2>
+        <p>Every architecture ships with failure conditions and deployment notes, so teams know exactly when and how to use it.</p>
+        <a href="https://www.jvzoo.com/b/0/433999/1" class="btn btn-primary mt-40" style="display:inline-block;">Get the Vault · $499</a>
+      </div>
+      <div class="card">
+        <ul class="checklist">
+          <li>40-page high-resolution PDF operational manual</li>
+          <li>30 vetted, executable prompt architectures (strategic, revenue, operational)</li>
+          <li>3-column grid layouts designed for executive clarity</li>
+          <li>"Validation Stamp" aesthetic for internal asset verification</li>
+          <li>Failure conditions &amp; deployment notes for every architecture</li>
+          <li>Strategic rollout framework (pilot, departmental, governance)</li>
+          <li>Version control protocols to prevent prompt drift</li>
+          <li>Single-entity internal organizational use license</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Who this is for</h3>
+        <ul class="checklist">
+          <li>Enterprise leaders and C-suite executives scaling AI initiatives</li>
+          <li>Operations teams standardizing workflows</li>
+          <li>Revenue organizations removing variance from sales execution</li>
+          <li>Strategy consultants and internal analysts</li>
+          <li>Organizations prioritizing governance, compliance, and auditability</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Who this is not for</h3>
+        <ul class="xlist">
+          <li>Individuals looking for a casual list of prompts</li>
+          <li>Hobbyists or casual AI users</li>
+          <li>Teams unwilling to implement strict operational discipline</li>
+          <li>Organizations prioritizing speed over structural integrity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="price-card">
+      <img class="cover" src="cover-execution-vault.png" alt="2026 AI Execution Vault PDF cover">
+      <span class="eyebrow" style="margin-bottom:10px;">Enterprise</span>
+      <h2 style="font-size:1.6rem;">2026 AI Execution Vault</h2>
+      <div class="price">$499</div>
+      <div class="price-note">One-time payment · Digital download (PDF)</div>
+      <a href="https://www.jvzoo.com/b/0/433999/1"><img src="https://i.jvzoo.com/0/433999/1" alt="VEXA AI Execution Vault" border="0" /></a>
+      <div class="micro">Secure checkout via JVZoo · Single-entity internal use license</div>
+      <div class="micro">Payments are processed by JVZoo (BBC Systems Inc.) as the retailer and an independent controller of your purchase data. See the <a href="https://www.jvzoo.com/privacy" target="_blank" rel="noopener noreferrer">JVZoo Privacy Policy</a>.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container-narrow">
+    <div class="legal legal-box">
+      <h3>Important purchase information</h3>
+      <strong>Non-refundable purchase:</strong> This is a digital product. All sales are final and non-refundable. By purchasing, you expressly request and consent to immediate delivery of the digital content upon purchase, and acknowledge that by downloading or accessing the product you waive your right of withdrawal under EU Directive 2011/83/EU.<br><br>
+      <strong>Disclaimer:</strong> This product does not provide any guarantee of income or success. The results achieved by the product owner or any other individuals mentioned are not indicative of future success or earnings. This website is not affiliated with Facebook or any of its associated entities.<br><br>
+      <strong>Retailer:</strong> JVZoo serves as the retailer for the products featured on this site. JVZoo® is a registered trademark of BBC Systems Inc., a Florida corporation located at 1809 E. Broadway Street, Suite 125, Oviedo, FL 32765, USA, and is used with permission. The role of JVZoo as retailer does not constitute an endorsement, approval, or review of these products.<br><br>
+      <strong>Copyright:</strong> All content on this website is protected by copyright law and the Digital Millennium Copyright Act. Unauthorized copying, duplication, or redistribution is prohibited.<br><br>Read the full <a href="disclaimer.html">Earnings &amp; Results Disclaimer</a>.
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="VEXA logo">
+        <p>Execution systems and professional training built on discipline, ethics and real skill development.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="jvzoo.html">High-Ticket Closer Blueprint</a>
+        <a href="ai-income-machine.html">AI Income Machine</a>
+        <a href="vexa-2026-ai-execution-vault.html">2026 AI Execution Vault</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">The VEXA Standard</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Member Login</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Earnings Disclaimer</a>
+        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};location.reload();return false;">Cookie Settings</a>
+      </div>
+    </div>
+    <div class="footer-bar">© 2026 VEXA. All rights reserved.</div>
+  </div>
 </footer>
-
+<!-- VEXA cookie consent + consent-gated analytics -->
+<div id="vexa-consent" role="dialog" aria-live="polite">
+  This site uses cookies for analytics only, and only with your consent. Read our
+  <a href="privacy.html">Privacy Policy</a>.<br>
+  <button id="vexa-consent-accept">Accept</button>
+  <button id="vexa-consent-decline">Decline</button>
+</div>
 <script>
-tsParticles.load("hero-bubbles", {
-  particles: {
-    number: { value: 25 },
-    color: { value: "#ff6f1f" },
-    move: { enable: true, speed: 1, direction: "top" }
+(function () {
+  var KEY = 'vexa_cookie_consent';
+  var banner = document.getElementById('vexa-consent');
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return 'accepted'; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadAnalytics() {
+    if (window.__vexaGaLoaded) return; window.__vexaGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-3D9J7PN0HL';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-3D9J7PN0HL', { anonymize_ip: true });
   }
-});
+  var c = stored();
+  if (c === 'accepted') { loadAnalytics(); }
+  else if (c !== 'declined') { banner.style.display = 'block'; }
+  document.getElementById('vexa-consent-accept').addEventListener('click', function () {
+    save('accepted'); banner.style.display = 'none'; loadAnalytics();
+  });
+  document.getElementById('vexa-consent-decline').addEventListener('click', function () {
+    save('declined'); banner.style.display = 'none';
+  });
+})();
 </script>
-
 </body>
 </html>
