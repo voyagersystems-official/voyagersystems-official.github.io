@@ -117,8 +117,11 @@
       <div class="footer-col">
         <h4>Legal</h4>
         <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="refunds.html">Refund Policy</a>
+        <a href="cookies.html">Cookie Policy</a>
         <a href="disclaimer.html">Earnings Disclaimer</a>
-        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};location.reload();return false;">Cookie Settings</a>
+        <a href="#" onclick="try{localStorage.removeItem('vexa_cookie_consent');}catch(e){};document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(n.indexOf('_ga')===0){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}});location.reload();return false;">Cookie Settings</a>
       </div>
     </div>
     <div class="footer-bar">© 2026 VEXA. All rights reserved.</div>
@@ -127,7 +130,7 @@
 <!-- VEXA cookie consent + consent-gated analytics -->
 <div id="vexa-consent" role="dialog" aria-live="polite">
   This site uses cookies for analytics only, and only with your consent. Read our
-  <a href="privacy.html">Privacy Policy</a>.<br>
+  <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookie Policy</a>.<br>
   <button id="vexa-consent-accept">Accept</button>
   <button id="vexa-consent-decline">Decline</button>
 </div>
@@ -135,7 +138,7 @@
 (function () {
   var KEY = 'vexa_cookie_consent';
   var banner = document.getElementById('vexa-consent');
-  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return 'accepted'; } }
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function loadAnalytics() {
     if (window.__vexaGaLoaded) return; window.__vexaGaLoaded = true;
@@ -162,4 +165,5 @@
 <script src="chat-widget.js" defer></script>
 </body>
 </html>
+
 
