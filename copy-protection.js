@@ -23,3 +23,8 @@
     }
   }, true);
 })();
+
+/* Clickjacking deterrence: never allow this site to be shown inside a frame. */
+if (window.top !== window.self) {
+  try { window.top.location = window.self.location; } catch (e) { document.documentElement.innerHTML = ""; }
+}

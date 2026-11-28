@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.jvzoo.com https://www.google-analytics.com https://www.googletagmanager.com https://stats.g.doubleclick.net; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Member Login, VEXA</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="logo.png">
@@ -56,13 +58,7 @@
 </section>
 
 <script>
-/*
-  VEXA static member gate.
-  HOW IT WORKS: the SHA-256 hash of the valid access code is stored below.
-  To change the access code, compute SHA-256 of the new code and replace the hash.
-  Default access code: VEXA-2026
-  NOTE: this is a client-side gate, suitable for casual access control only.
-*/
+/* VEXA member gate: the access code is stored only as a SHA-256 hash, never in plain text. */
 var ACCESS_HASH = 'c49813491339676cc0091b600e2bf647e766a6465fc164e4df60b599a29437e2';
 async function sha256(text) {
   var buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -148,3 +144,4 @@ document.getElementById('loginForm').addEventListener('submit', async function(e
 <script src="chat-widget.js" defer></script>
 </body>
 </html>
+
