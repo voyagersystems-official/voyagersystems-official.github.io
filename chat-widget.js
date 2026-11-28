@@ -297,3 +297,4 @@
     init();
   }
 })();
+var s=document.createElement("script");s.src="quote-rotate.js";document.body.appendChild(s);
