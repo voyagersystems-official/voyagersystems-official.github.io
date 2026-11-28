@@ -1,8 +1,8 @@
-/* VEXA chat helper: V. Self-contained, no dependencies. */
+/* VEXA chat helper: V Bot. Self-contained, no dependencies. */
 (function () {
   "use strict";
 
-  var BOT_NAME = "V";
+  var BOT_NAME = "V Bot";
 
   var CSS = [
     "#vexa-chat-launcher{position:fixed;bottom:22px;right:22px;z-index:99998;display:flex;align-items:center;gap:9px;",
@@ -176,18 +176,18 @@
     style.textContent = CSS;
     document.head.appendChild(style);
 
-    var launcher = el("button", "", "V");
+    var launcher = el("button", "", "V Bot");
     launcher.id = "vexa-chat-launcher";
-    launcher.setAttribute("aria-label", "Chat with V, the VEXA assistant");
-    launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with V</span><span class=\"vexa-chat-dot\"></span>";
+    launcher.setAttribute("aria-label", "Chat with V Bot, the VEXA assistant");
+    launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with V Bot</span><span class=\"vexa-chat-dot\"></span>";
 
     var panel = el("div");
     panel.id = "vexa-chat-panel";
     panel.setAttribute("role", "dialog");
-    panel.setAttribute("aria-label", "V, VEXA assistant");
+    panel.setAttribute("aria-label", "V Bot, VEXA assistant");
 
     var head = el("div", "vexa-chat-head");
-    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">V</div><div class=\"vexa-chat-sub\">VEXA assistant &middot; replies instantly</div></div>";
+    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">V Bot</div><div class=\"vexa-chat-sub\">VEXA assistant &middot; replies instantly</div></div>";
     var closeBtn = el("button", "", "&times;");
     closeBtn.id = "vexa-chat-close";
     closeBtn.setAttribute("aria-label", "Close chat");
