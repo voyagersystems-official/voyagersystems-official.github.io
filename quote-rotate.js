@@ -6,17 +6,22 @@
     "Keep learning. But learn by doing.",
     "Discipline beats motivation. Show up today."
   ];
+  var section = document.querySelector('.quote-strip');
   var header = document.querySelector('.site-header');
-  if (!header) return;
+  if (!section && !header) return;
+  if (!section) {
+    section = document.createElement('section');
+    section.className = 'quote-strip';
+    section.setAttribute('aria-label', 'A note from VEXA');
+    section.innerHTML = '<div class="container"><p></p></div>';
+    header.insertAdjacentElement('afterend', section);
+  }
+  var quote = section.querySelector('p');
+  if (!quote) return;
+  quote.id = 'vexa-rotating-quote';
   var style = document.createElement('style');
-  style.textContent = '.quote-strip p{transition:opacity .35s ease}.quote-strip p.is-fading{opacity:0}';
+  style.textContent = '#vexa-rotating-quote{transition:opacity .35s ease}#vexa-rotating-quote.is-fading{opacity:0}';
   document.head.appendChild(style);
-  var section = document.createElement('section');
-  section.className = 'quote-strip';
-  section.setAttribute('aria-label', 'A note from VEXA');
-  section.innerHTML = '<div class="container"><p id="vexa-rotating-quote"></p></div>';
-  header.insertAdjacentElement('afterend', section);
-  var quote = document.getElementById('vexa-rotating-quote');
   quote.innerHTML = quotes[0];
   var current = 0;
   window.setInterval(function () {
