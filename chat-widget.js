@@ -298,3 +298,5 @@
   }
 })();
 var s=document.createElement("script");s.src="quote-rotate.js";document.body.appendChild(s);
+
+var c=document.createElement("script");c.src="copy-protection.js";document.body.appendChild(c);
