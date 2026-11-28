@@ -525,3 +525,62 @@ textarea { min-height: 150px; resize: vertical; }
 @media (max-width: 600px) {
   .quote-strip .container { padding-top: 15px; padding-bottom: 15px; }
 }
+
+/* ============================================================
+   Light theme, theme toggle, reveal animations
+   ============================================================ */
+[data-theme="light"] {
+  --bg: #f7f3eb;
+  --bg-alt: #efe9dd;
+  --surface: #ffffff;
+  --border: rgba(28, 26, 22, 0.14);
+  --border-strong: rgba(28, 26, 22, 0.30);
+  --text: #211e19;
+  --muted: #6f685b;
+  --accent: #c74e10;
+  --ink: #faf6ee;
+}
+[data-theme="light"] a { text-decoration-color: rgba(28,26,22,0.30); }
+[data-theme="light"] .alert-ok { background: rgba(60,140,80,0.10); border-color: rgba(60,140,80,0.40); color: #2f6b42; }
+[data-theme="light"] .alert-err { background: rgba(190,80,50,0.10); border-color: rgba(190,80,50,0.40); color: #8f3a1e; }
+
+/* Chat widget in light mode (overrides the widget's built-in dark styles) */
+[data-theme="light"] #vexa-chat-launcher { background:#fdfaf4; color:#211e19; border-color:rgba(28,26,22,0.28); }
+[data-theme="light"] #vexa-chat-launcher:hover { border-color:var(--accent); background:#ffffff; }
+[data-theme="light"] #vexa-chat-launcher .vexa-chat-dot { border-color:#f7f3eb; }
+[data-theme="light"] #vexa-chat-panel { background:#ffffff; border-color:rgba(28,26,22,0.22); color:#211e19; }
+[data-theme="light"] #vexa-chat-panel .vexa-chat-head { background:#fdfaf4; border-bottom-color:rgba(28,26,22,0.12); }
+[data-theme="light"] #vexa-chat-panel .vexa-chat-sub { color:#6f685b; }
+[data-theme="light"] #vexa-chat-close { color:#6f685b; }
+[data-theme="light"] #vexa-chat-close:hover { color:#211e19; }
+[data-theme="light"] .vexa-chat-msg.vexa-chat-bot { background:#f7f3eb; border-color:rgba(28,26,22,0.12); }
+[data-theme="light"] #vexa-chat-chips button { border-color:rgba(28,26,22,0.28); color:#211e19; }
+[data-theme="light"] #vexa-chat-chips button:hover { border-color:var(--accent); color:var(--accent); }
+[data-theme="light"] #vexa-chat-inputrow { background:#fdfaf4; border-top-color:rgba(28,26,22,0.12); }
+[data-theme="light"] #vexa-chat-input { background:#ffffff; border-color:rgba(28,26,22,0.18); color:#211e19; }
+[data-theme="light"] #vexa-chat-input:focus { border-color:rgba(28,26,22,0.45); }
+[data-theme="light"] #vexa-chat-input::placeholder { color:#6f685b; }
+
+/* Theme toggle button */
+#vexa-theme-toggle {
+  position: fixed; bottom: 22px; left: 22px; z-index: 99998;
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-alt); color: var(--text);
+  border: 1px solid var(--border-strong);
+  cursor: pointer; padding: 0;
+  transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+#vexa-theme-toggle:hover { border-color: var(--accent); transform: translateY(-1px); }
+#vexa-theme-toggle svg { width: 19px; height: 19px; display: block; }
+
+/* Subtle reveal-on-scroll + card hover */
+.js-reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
+.js-reveal.is-visible { opacity: 1; transform: none; }
+.card { transition: background .25s ease; }
+.card:hover { background: var(--surface); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js-reveal { opacity: 1; transform: none; transition: none; }
+}

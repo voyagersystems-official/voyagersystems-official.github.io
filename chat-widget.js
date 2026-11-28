@@ -54,7 +54,7 @@
     {
       keys: ["hello", "hi", "hey", "salam", "salaam", "good morning", "good evening", "yo"],
       minLen: true,
-      answer: "Hey, I'm " + BOT_NAME + ", the VEXA assistant. I can help with products, prices, payments, refunds and member access. What do you need?"
+      answer: "Hey, I'm " + BOT_NAME + ", the VEXA assistant. I can help with products, prices, payments, refunds and getting your purchase. What do you need?"
     },
     {
       keys: ["what is vexa", "about vexa", "who are you guys", "who are you", "what do you do", "about the company", "what is this site", "about"],
@@ -94,7 +94,7 @@
     },
     {
       keys: ["access code", "login", "log in", "sign in", "members area", "member area", "members", "cant login", "can't log in", "code not working", "lost my code", "password"],
-      answer: "The members area opens with the access code delivered in your purchase confirmation email. Enter it here: <a href=\"login.html\">login.html</a>\n\nIf your code is missing or rejected, check the purchase confirmation first, then leave us a message on the <a href=\"contact.html\">Contact page</a> with the product name and purchase email. We will sort it out."
+      answer: "Your purchase is delivered instantly by JVZoo to the email you used at checkout, no separate login is needed. Check the purchase confirmation email (and the spam folder).\n\nMissing it? Leave a message on the <a href=\"contact.html\">Contact page</a> with the product name and purchase email and we will sort it out."
     },
     {
       keys: ["didnt receive", "didn't receive", "did not receive", "no email", "where is my product", "download", "delivery", "never got", "didnt get", "didn't get", "access my purchase", "get my purchase"],
@@ -136,11 +136,11 @@
     "Products & prices",
     "How do I pay?",
     "Refund policy",
-    "I lost my access code",
+    "I didn't get my purchase",
     "Talk to a human"
   ];
 
-  var GREETING = "Hey, I'm " + BOT_NAME + ", the VEXA assistant. Ask me anything about our products, prices, payments, refunds or member access. If I can't answer, I'll point you to a human.";
+  var GREETING = "Hey, I'm " + BOT_NAME + ", the VEXA assistant. Ask me anything about our products, prices, payments, refunds or getting your purchase. If I can't answer, I'll point you to a human.";
 
   function norm(s) {
     return (" " + s.toLowerCase().replace(/[^a-z0-9$\s]/g, " ").replace(/\s+/g, " ") + " ");
@@ -299,4 +299,4 @@
 })();
 
 var c=document.createElement("script");c.src="copy-protection.js";document.body.appendChild(c);
-
+var p=document.createElement("script");p.src="site-polish.js";document.body.appendChild(p);
