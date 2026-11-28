@@ -1,8 +1,8 @@
-/* VEXA chat helper: Vera. Self-contained, no dependencies. */
+/* VEXA chat helper: Vex. Self-contained, no dependencies. */
 (function () {
   "use strict";
 
-  var BOT_NAME = "Vera";
+  var BOT_NAME = "Vex";
 
   var CSS = [
     "#vexa-chat-launcher{position:fixed;bottom:22px;right:22px;z-index:99998;display:flex;align-items:center;gap:9px;",
@@ -176,18 +176,18 @@
     style.textContent = CSS;
     document.head.appendChild(style);
 
-    var launcher = el("button", "", "Vera");
+    var launcher = el("button", "", "Vex");
     launcher.id = "vexa-chat-launcher";
-    launcher.setAttribute("aria-label", "Chat with Vera, the VEXA assistant");
-    launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with Vera</span><span class=\"vexa-chat-dot\"></span>";
+    launcher.setAttribute("aria-label", "Chat with Vex, the VEXA assistant");
+    launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with Vex</span><span class=\"vexa-chat-dot\"></span>";
 
     var panel = el("div");
     panel.id = "vexa-chat-panel";
     panel.setAttribute("role", "dialog");
-    panel.setAttribute("aria-label", "Vera, VEXA assistant");
+    panel.setAttribute("aria-label", "Vex, VEXA assistant");
 
     var head = el("div", "vexa-chat-head");
-    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">Vera</div><div class=\"vexa-chat-sub\">VEXA assistant &middot; replies instantly</div></div>";
+    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">Vex</div><div class=\"vexa-chat-sub\">VEXA assistant &middot; replies instantly</div></div>";
     var closeBtn = el("button", "", "&times;");
     closeBtn.id = "vexa-chat-close";
     closeBtn.setAttribute("aria-label", "Close chat");
@@ -275,7 +275,7 @@
     input.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
         var v = input.value.trim();
-        if (!v) return;
+    if (!v) return;
         input.value = "";
         ask(v);
       }
