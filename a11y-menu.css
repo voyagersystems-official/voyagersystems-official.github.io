@@ -1,0 +1,84 @@
+/* VEXA accessibility menu. Floating button + panel, plus the user-chosen display modes. */
+#vexa-a11y-btn {
+  position: fixed; bottom: 22px; left: 78px; z-index: 99998;
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-alt); color: var(--text);
+  border: 1px solid var(--border-strong);
+  cursor: pointer; padding: 0;
+  transition: border-color .2s ease, background .2s ease;
+}
+#vexa-a11y-btn:hover, #vexa-a11y-btn[aria-expanded="true"] { border-color: var(--accent); }
+#vexa-a11y-btn:focus-visible, #vexa-a11y-panel button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#vexa-a11y-btn svg { width: 22px; height: 22px; display: block; }
+
+#vexa-a11y-panel {
+  position: fixed; bottom: 78px; left: 22px; z-index: 99999;
+  width: 320px; max-width: calc(100vw - 44px); max-height: calc(100vh - 100px); overflow-y: auto;
+  background: var(--surface); color: var(--text);
+  border: 1px solid var(--border-strong); border-radius: 6px;
+  padding: 16px; font-family: var(--font-body); font-size: 15px; line-height: 1.4;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+#vexa-a11y-panel[hidden] { display: none; }
+#vexa-a11y-panel .a11y-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+#vexa-a11y-panel h2 { font-family: var(--font-body); font-size: 17px; font-weight: 600; letter-spacing: 0; line-height: 1.2; margin: 0; }
+#vexa-a11y-panel button {
+  font-family: inherit; font-size: 15px; color: var(--text); background: transparent;
+  border: 1px solid var(--border-strong); border-radius: 4px;
+  padding: 10px 12px; min-height: 44px; cursor: pointer; text-align: left;
+}
+#vexa-a11y-panel button:hover { border-color: var(--accent); }
+#vexa-a11y-panel .a11y-close { text-align: center; min-width: 44px; padding: 8px 12px; }
+#vexa-a11y-panel .a11y-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+#vexa-a11y-panel .a11y-row .a11y-label { flex: 1; }
+#vexa-a11y-panel .a11y-row button { text-align: center; min-width: 48px; }
+#vexa-a11y-panel .a11y-toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 8px; }
+#vexa-a11y-panel .a11y-toggle .a11y-state { font-weight: 600; color: var(--muted); }
+#vexa-a11y-panel .a11y-toggle[aria-pressed="true"] { border-color: var(--accent); background: rgba(63,181,111,.14); }
+#vexa-a11y-panel .a11y-toggle[aria-pressed="true"] .a11y-state { color: var(--accent); }
+#vexa-a11y-panel .a11y-reset { width: 100%; text-align: center; margin-top: 4px; }
+#vexa-a11y-panel .a11y-note { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+
+/* Larger text steps (the site sizes text in rem, so this scales it) */
+html.a11y-text-1 { font-size: 112.5%; }
+html.a11y-text-2 { font-size: 125%; }
+html.a11y-text-3 { font-size: 150%; }
+/* the menu itself keeps a fixed size so it stays usable */
+
+/* Underline links */
+html.a11y-links a { text-decoration: underline !important; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+
+/* Readable font */
+html.a11y-font body, html.a11y-font h1, html.a11y-font h2, html.a11y-font h3, html.a11y-font h4,
+html.a11y-font button, html.a11y-font input, html.a11y-font textarea, html.a11y-font select,
+html.a11y-font #vexa-a11y-panel, html.a11y-font #vexa-chat-launcher, html.a11y-font #vexa-chat-panel, html.a11y-font #vexa-chat-panel * {
+  font-family: Verdana, Tahoma, Arial, sans-serif !important;
+  letter-spacing: 0.01em !important;
+}
+html.a11y-font body { line-height: 1.8; }
+html.a11y-font h1, html.a11y-font h2, html.a11y-font h3 { line-height: 1.25; font-weight: 600; }
+
+/* Reduce motion */
+html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after {
+  animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+html.a11y-motion .js-reveal { opacity: 1 !important; transform: none !important; }
+
+/* High contrast */
+html.a11y-contrast[data-theme="dark"], html.a11y-contrast:not([data-theme]) {
+  --bg: #000; --bg-alt: #000; --surface: #000;
+  --border: #fff; --border-strong: #fff; --text: #fff; --muted: #fff; --accent: #5dff9d; --ink: #000;
+}
+html.a11y-contrast[data-theme="light"] {
+  --bg: #fff; --bg-alt: #fff; --surface: #fff;
+  --border: #000; --border-strong: #000; --text: #000; --muted: #000; --accent: #00561f; --ink: #fff;
+}
+html.a11y-contrast p, html.a11y-contrast li { color: var(--text); }
+html.a11y-contrast a { text-decoration-color: currentColor; }
+html.a11y-contrast[data-theme="dark"] #vexa-chat-launcher, html.a11y-contrast[data-theme="dark"] #vexa-chat-panel { background: #000 !important; color: #fff !important; border-color: #fff !important; }
+html.a11y-contrast[data-theme="light"] #vexa-chat-launcher, html.a11y-contrast[data-theme="light"] #vexa-chat-panel { background: #fff !important; color: #000 !important; border-color: #000 !important; }
+
+@media (max-width: 480px) {
+  #vexa-a11y-panel { left: 12px; bottom: 76px; }
+                                           }
