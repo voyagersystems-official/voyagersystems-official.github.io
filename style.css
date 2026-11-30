@@ -364,6 +364,14 @@ textarea { min-height: 150px; resize: vertical; }
   flex-wrap: wrap;
   gap: 8px;
 }
+/* Site-wide note in the footer (donations / payments) */
+.footer-note {
+  padding: 0 0 24px;
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
 
 /* ---------- Cookie consent ---------- */
 #vexa-consent {
