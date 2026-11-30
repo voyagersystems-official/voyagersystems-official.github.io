@@ -81,4 +81,4 @@ html.a11y-contrast[data-theme="light"] #vexa-chat-launcher, html.a11y-contrast[d
 
 @media (max-width: 480px) {
   #vexa-a11y-panel { left: 12px; bottom: 76px; }
-                                           }
+}
