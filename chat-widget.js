@@ -300,3 +300,4 @@
 
 var c=document.createElement("script");c.src="copy-protection.js";document.body.appendChild(c);
 var p=document.createElement("script");p.src="site-polish.js";document.body.appendChild(p);
+var a=document.createElement("script");a.src="a11y-menu.js";document.body.appendChild(a);
