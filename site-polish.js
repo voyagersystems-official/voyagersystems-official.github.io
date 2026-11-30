@@ -56,7 +56,33 @@
     targets.forEach(function (el) { io.observe(el); });
   }
 
-  function init() { initTheme(); initReveal(); }
+  /* Rebrand notice: slim bar on the homepage, plus a line in every page footer. */
+  function initNotice() {
+    var msg = "VEXA is rebranding. A new name is coming soon.";
+    var st = document.createElement("style");
+    st.textContent = ".rebrand-bar{background:var(--bg-alt);color:var(--text);border-bottom:1px solid var(--border-strong);text-align:center;font-size:.875rem;line-height:1.4;padding:.45rem 1rem;margin:0}";
+    document.head.appendChild(st);
+    var foot = document.querySelector(".site-footer .footer-note");
+    if (foot) {
+      var fp = document.createElement("p");
+      fp.className = "footer-note";
+      fp.textContent = msg;
+      foot.parentNode.insertBefore(fp, foot);
+    }
+    var path = location.pathname.replace(/\/+$/, "");
+    var home = path === "" || /\/index\.html$/.test(path);
+    if (home) {
+      var bar = document.createElement("p");
+      bar.className = "rebrand-bar";
+      bar.setAttribute("role", "note");
+      bar.textContent = msg;
+      var skip = document.querySelector(".skip-link");
+      if (skip && skip.nextSibling) skip.parentNode.insertBefore(bar, skip.nextSibling);
+      else document.body.insertBefore(bar, document.body.firstChild);
+    }
+  }
+
+  function init() { initTheme(); initReveal(); initNotice(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
