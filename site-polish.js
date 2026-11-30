@@ -1,6 +1,8 @@
 /* VEXA site polish: dark/light theme toggle + subtle reveal animations. */
 (function () {
   "use strict";
+  /* MAINTENANCE-REDIRECT: remove this line to restore the site. */
+  if (!/\/maintenance\.html$/.test(location.pathname)) { location.replace("/maintenance.html"); return; }
 
   var KEY = "vexa-theme";
   function systemTheme() {
