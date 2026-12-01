@@ -1,4 +1,4 @@
-/* VEXA chat helper: V Bot. Self-contained, no dependencies. */
+/* Voyager Systems chat helper: V Bot. Self-contained, no dependencies. */
 (function () {
   "use strict";
 
@@ -54,11 +54,11 @@
     {
       keys: ["hello", "hi", "hey", "salam", "salaam", "good morning", "good evening", "yo"],
       minLen: true,
-      answer: "Hey, I'm " + BOT_NAME + ", the VEXA assistant. I can help with products, prices, payments, refunds and getting your purchase. What do you need?"
+      answer: "Hey, I'm " + BOT_NAME + ", the Voyager Systems assistant. I can help with products, prices, payments, refunds and getting your purchase. What do you need?"
     },
     {
       keys: ["what is vexa", "about vexa", "who are you guys", "who are you", "what do you do", "about the company", "what is this site", "about"],
-      answer: "VEXA builds execution systems and professional training, built on discipline, ethics and real skill development. The full story is on The VEXA Standard page: <a href=\"about.html\">about.html</a>"
+      answer: "Voyager Systems builds execution systems and professional training, built on discipline, ethics and real skill development. The full story is on The Voyager Systems Standard page: <a href=\"about.html\">about.html</a>"
     },
     {
       keys: ["high-ticket closer", "high ticket", "closer blueprint", "closing", "sales training", "flagship", "the blueprint"],
@@ -86,7 +86,7 @@
     },
     {
       keys: ["payment problem", "payment failed", "declined", "card declined", "charged twice", "double charged", "payment issue", "cant pay", "can't pay", "cannot pay", "wont accept my card", "won't accept", "payment not working", "error at checkout", "trouble paying", "money taken"],
-      answer: "Payments are processed by JVZoo (the retailer), not by VEXA directly. First check your inbox for a JVZoo receipt: it confirms whether the charge went through.\n\nIf something is still wrong, leave us a message on the <a href=\"contact.html\">Contact page</a>: tell us which product it was (Blueprint, AI Income Machine or Vault), what happened at checkout, and the email you used. We will get back to you."
+      answer: "Payments are processed by JVZoo (the retailer), not by Voyager Systems directly. First check your inbox for a JVZoo receipt: it confirms whether the charge went through.\n\nIf something is still wrong, leave us a message on the <a href=\"contact.html\">Contact page</a>: tell us which product it was (Blueprint, AI Income Machine or Vault), what happened at checkout, and the email you used. We will get back to you."
     },
     {
       keys: ["refund", "money back", "cancel my order", "get my money", "return"],
@@ -102,11 +102,11 @@
     },
     {
       keys: ["guarantee", "will i make money", "income claim", "results", "does it work", "scam", "legit", "trust", "real"],
-      answer: "Fair question. No income is guaranteed: every figure on this site is an illustrative example, not a promise, and the full <a href=\"disclaimer.html\">Earnings Disclaimer</a> says exactly that.\n\nOn trust: payments are handled by JVZoo (BBC Systems Inc.) as the retailer, our terms are in the open on the <a href=\"privacy.html\">Privacy Policy</a>, and the thinking behind VEXA is on <a href=\"about.html\">The VEXA Standard</a>."
+      answer: "Fair question. No income is guaranteed: every figure on this site is an illustrative example, not a promise, and the full <a href=\"disclaimer.html\">Earnings Disclaimer</a> says exactly that.\n\nOn trust: payments are handled by JVZoo (BBC Systems Inc.) as the retailer, our terms are in the open on the <a href=\"privacy.html\">Privacy Policy</a>, and the thinking behind Voyager Systems is on <a href=\"about.html\">The Voyager Systems Standard</a>."
     },
     {
       keys: ["affiliate", "promote", "partner", "commission", "jv"],
-      answer: "VEXA products are promoted through JVZoo affiliates. For partnership or affiliate questions, leave a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you."
+      answer: "Voyager Systems products are promoted through JVZoo affiliates. For partnership or affiliate questions, leave a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you."
     },
     {
       keys: ["privacy", "my data", "cookies", "cookie", "gdpr", "personal information"],
@@ -118,7 +118,7 @@
     },
     {
       keys: ["jvzoo", "who is jvzoo", "what is jvzoo", "bbc systems"],
-      answer: "JVZoo (BBC Systems Inc.) is the retailer for all VEXA products: they run the secure checkout, process your payment and deliver your purchase confirmation. That is why their name appears on your receipt. VEXA builds the products; JVZoo handles the transaction."
+      answer: "JVZoo (BBC Systems Inc.) is the retailer for all Voyager Systems products: they run the secure checkout, process your payment and deliver your purchase confirmation. That is why their name appears on your receipt. Voyager Systems builds the products; JVZoo handles the transaction."
     },
     {
       keys: ["thank", "thanks", "thx", "great", "cool", "awesome", "perfect"],
@@ -140,7 +140,7 @@
     "Talk to a human"
   ];
 
-  var GREETING = "Hey, I'm " + BOT_NAME + ", the VEXA assistant. Ask me anything about our products, prices, payments, refunds or getting your purchase. If I can't answer, I'll point you to a human.";
+  var GREETING = "Hey, I'm " + BOT_NAME + ", the Voyager Systems assistant. Ask me anything about our products, prices, payments, refunds or getting your purchase. If I can't answer, I'll point you to a human.";
 
   function norm(s) {
     return (" " + s.toLowerCase().replace(/[^a-z0-9$\s]/g, " ").replace(/\s+/g, " ") + " ");
@@ -178,16 +178,16 @@
 
     var launcher = el("button", "", "V Bot");
     launcher.id = "vexa-chat-launcher";
-    launcher.setAttribute("aria-label", "Chat with V Bot, the VEXA assistant");
+    launcher.setAttribute("aria-label", "Chat with V Bot, the Voyager Systems assistant");
     launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with V Bot</span><span class=\"vexa-chat-dot\"></span>";
 
     var panel = el("div");
     panel.id = "vexa-chat-panel";
     panel.setAttribute("role", "dialog");
-    panel.setAttribute("aria-label", "V Bot, VEXA assistant");
+    panel.setAttribute("aria-label", "V Bot, Voyager Systems assistant");
 
     var head = el("div", "vexa-chat-head");
-    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">V Bot</div><div class=\"vexa-chat-sub\">VEXA assistant &middot; replies instantly</div></div>";
+    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">V Bot</div><div class=\"vexa-chat-sub\">Voyager Systems assistant &middot; replies instantly</div></div>";
     var closeBtn = el("button", "", "&times;");
     closeBtn.id = "vexa-chat-close";
     closeBtn.setAttribute("aria-label", "Close chat");
