@@ -1,4 +1,4 @@
-/* VEXA accessibility menu. Floating button + panel, plus the user-chosen display modes. */
+/* Voyager Systems accessibility menu. Floating button + panel, plus the user-chosen display modes. */
 #vexa-a11y-btn {
   position: fixed; bottom: 22px; left: 78px; z-index: 99998;
   width: 44px; height: 44px; border-radius: 50%;
