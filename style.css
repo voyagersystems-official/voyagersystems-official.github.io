@@ -612,3 +612,40 @@ textarea { min-height: 150px; resize: vertical; }
   html { scroll-behavior: auto; }
   .js-reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ============================================================
+   Voyager Systems institutional look (Dec 2026)
+   Neutral palette, square corners, sans-serif headings, thin rules.
+   Undo: delete everything from this comment to the end of the file.
+   ============================================================ */
+:root {
+  --bg: #0a0b0d;
+  --bg-alt: #0f1114;
+  --surface: #14171b;
+  --border: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --text: #f2f3f4;
+  --muted: #9aa0a8;
+  --radius: 0;
+  --radius-sm: 0;
+  --font-display: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-alt: #f3f4f5;
+  --surface: #ffffff;
+  --border: rgba(17, 20, 24, 0.14);
+  --border-strong: rgba(17, 20, 24, 0.34);
+  --text: #111418;
+  --muted: #565d66;
+  --ink: #ffffff;
+}
+[data-theme="light"] a { text-decoration-color: rgba(17, 20, 24, 0.35); }
+[data-theme="light"] #vexa-chat-launcher { background: #ffffff; color: #111418; border-color: rgba(17, 20, 24, 0.3); }
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.025em; line-height: 1.1; }
+h1 { font-size: clamp(2.4rem, 5.2vw, 3.9rem); }
+.site-header { border-bottom: 1px solid var(--border-strong); }
+.btn { text-transform: uppercase; letter-spacing: 0.07em; font-size: 0.8rem; font-weight: 600; border-radius: 0; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.74rem; font-weight: 600; }
+.card, .price-card, .product-card { border-radius: 0; border-top: 2px solid var(--text); }
+.hero, .page-hero { border-bottom: 1px solid var(--border); }
