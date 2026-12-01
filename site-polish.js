@@ -1,4 +1,4 @@
-/* VEXA site polish: dark/light theme toggle + subtle reveal animations. */
+/* Voyager Systems site polish: dark/light theme toggle + subtle reveal animations. */
 (function () {
   "use strict";
   /* MAINTENANCE-REDIRECT: remove this line to restore the site. */
@@ -60,7 +60,7 @@
 
   /* Rebrand notice: slim bar on the homepage, plus a line in every page footer. */
   function initNotice() {
-    var msg = "VEXA is rebranding. A new name is coming soon.";
+    var msg = "We have a new name: Voyager Systems (formerly VEXA).";
     var st = document.createElement("style");
     st.textContent = ".rebrand-bar{background:var(--bg-alt);color:var(--text);border-bottom:1px solid var(--border-strong);text-align:center;font-size:.875rem;line-height:1.4;padding:.45rem 1rem;margin:0}";
     document.head.appendChild(st);
