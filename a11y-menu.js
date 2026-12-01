@@ -1,4 +1,4 @@
-/* VEXA accessibility menu. Settings live only in this browser (localStorage). No data is sent anywhere. */
+/* Voyager Systems accessibility menu. Settings live only in this browser (localStorage). No data is sent anywhere. */
 (function () {
   "use strict";
   var KEY = "vexa-a11y";
