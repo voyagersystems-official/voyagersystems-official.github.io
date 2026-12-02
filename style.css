@@ -653,3 +653,7 @@ h1 { font-size: clamp(2.4rem, 5.2vw, 3.9rem); }
 .vs-logo { display: block; flex: none; color: var(--text); }
 .vs-lockup { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
 .vs-lockup span { font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.95rem; color: var(--text); }
+
+/* Logo: swap by changing the logo-1.svg name below (logo-2.svg or logo-3.svg) and replace favicon.svg with favicon-2.svg or favicon-3.svg. */
+.vs-logo { display: block; flex: none; width: 34px; height: 34px; background-color: currentColor; -webkit-mask: url("logo-1.svg") center / contain no-repeat; mask: url("logo-1.svg") center / contain no-repeat; }
+.vs-logo.vs-logo-lg { width: 38px; height: 38px; }
