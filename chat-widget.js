@@ -82,11 +82,11 @@
     },
     {
       keys: ["how do i pay", "how to pay", "payment method", "payment methods", "credit card", "debit card", "paypal", "checkout", "how to buy", "how do i buy", "purchase", "where do i buy", "buy now"],
-      answer: "All three products are outdated editions and access is closed, so there is nothing to buy right now. Past purchases were processed by JVZoo (BBC Systems Inc.), the retailer of record. Questions? Leave a message on the <a href=\"contact.html\">Contact page</a>."
+      answer: "All three products are outdated editions and access is closed, so there is nothing to buy right now. Past purchases were handled by a third-party payment processor. Questions? Leave a message on the <a href=\"contact.html\">Contact page</a>."
     },
     {
       keys: ["payment problem", "payment failed", "declined", "card declined", "charged twice", "double charged", "payment issue", "cant pay", "can't pay", "cannot pay", "wont accept my card", "won't accept", "payment not working", "error at checkout", "trouble paying", "money taken"],
-      answer: "Payments are processed by JVZoo (the retailer), not by Voyager Systems directly. First check your inbox for a JVZoo receipt: it confirms whether the charge went through.\n\nIf something is still wrong, leave us a message on the <a href=\"contact.html\">Contact page</a>: tell us which product it was (Blueprint, AI Income Machine or Vault), what happened at checkout, and the email you used. We will get back to you."
+      answer: "Payments were processed by a third-party payment processor, not by Voyager Systems directly. First check your inbox for the payment receipt: it confirms whether the charge went through.\n\nIf something is still wrong, leave us a message on the <a href=\"contact.html\">Contact page</a>: tell us which product it was (Blueprint, AI Income Machine or Vault), what happened at checkout, and the email you used. We will get back to you."
     },
     {
       keys: ["refund", "money back", "cancel my order", "get my money", "return"],
@@ -94,31 +94,27 @@
     },
     {
       keys: ["access code", "login", "log in", "sign in", "members area", "member area", "members", "cant login", "can't log in", "code not working", "lost my code", "password"],
-      answer: "Your purchase is delivered instantly by JVZoo to the email you used at checkout, no separate login is needed. Check the purchase confirmation email (and the spam folder).\n\nMissing it? Leave a message on the <a href=\"contact.html\">Contact page</a> with the product name and purchase email and we will sort it out."
+      answer: "Your purchase is delivered instantly to the email you used at checkout, no separate login is needed. Check the purchase confirmation email (and the spam folder).\n\nMissing it? Leave a message on the <a href=\"contact.html\">Contact page</a> with the product name and purchase email and we will sort it out."
     },
     {
       keys: ["didnt receive", "didn't receive", "did not receive", "no email", "where is my product", "download", "delivery", "never got", "didnt get", "didn't get", "access my purchase", "get my purchase"],
-      answer: "Access is instant after checkout through JVZoo, and your purchase confirmation email carries your access details. Check spam and promotions folders too.\n\nStill nothing? Message us on the <a href=\"contact.html\">Contact page</a>: product name, purchase email, and roughly when you bought it. We will get back to you."
+      answer: "Your purchase confirmation email carries your access details. Check spam and promotions folders too.\n\nStill nothing? Message us on the <a href=\"contact.html\">Contact page</a>: product name, purchase email, and roughly when you bought it. We will get back to you."
     },
     {
       keys: ["guarantee", "will i make money", "income claim", "results", "does it work", "scam", "legit", "trust", "real"],
-      answer: "Fair question. No income is guaranteed: every figure on this site is an illustrative example, not a promise, and the full <a href=\"disclaimer.html\">Earnings Disclaimer</a> says exactly that.\n\nOn trust: payments are handled by JVZoo (BBC Systems Inc.) as the retailer, our terms are in the open on the <a href=\"privacy.html\">Privacy Policy</a>, and the thinking behind Voyager Systems is on <a href=\"about.html\">The Voyager Systems Standard</a>."
+      answer: "Fair question. No income is guaranteed: every figure on this site is an illustrative example, not a promise, and the full <a href=\"disclaimer.html\">Earnings Disclaimer</a> says exactly that.\n\nOn trust: past payments were handled by a third-party payment processor, our terms are in the open on the <a href=\"privacy.html\">Privacy Policy</a>, and the thinking behind Voyager Systems is on <a href=\"about.html\">The Voyager Systems Standard</a>."
     },
     {
       keys: ["affiliate", "promote", "partner", "commission", "jv"],
-      answer: "Voyager Systems products are promoted through JVZoo affiliates. For partnership or affiliate questions, leave a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you."
+      answer: "For partnership or affiliate questions, leave a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you."
     },
     {
       keys: ["privacy", "my data", "cookies", "cookie", "gdpr", "personal information"],
-      answer: "Everything about data handling is in the <a href=\"privacy.html\">Privacy Policy</a>. Short version: this site uses cookies for analytics only, and only with your consent. Purchase data is processed by JVZoo as the retailer under the JVZoo Privacy Policy."
+      answer: "Everything about data handling is in the <a href=\"privacy.html\">Privacy Policy</a>. Short version: this site uses cookies for analytics only, and only with your consent. Past purchase data was processed by a third-party payment processor under its own privacy policy."
     },
     {
       keys: ["contact", "talk to a human", "real person", "support", "help me", "email you", "reach you", "customer service", "speak to someone"],
       answer: "You can reach the team directly through the <a href=\"contact.html\">Contact page</a>: leave your name, email and what it is about (include the product name if it is about an order or payment). We respond clearly and directly."
-    },
-    {
-      keys: ["jvzoo", "who is jvzoo", "what is jvzoo", "bbc systems"],
-      answer: "JVZoo (BBC Systems Inc.) is the retailer for all Voyager Systems products: they run the secure checkout, process your payment and deliver your purchase confirmation. That is why their name appears on your receipt. Voyager Systems builds the products; JVZoo handles the transaction."
     },
     {
       keys: ["thank", "thanks", "thx", "great", "cool", "awesome", "perfect"],
@@ -130,7 +126,7 @@
     }
   ];
 
-  var FALLBACK = "That one is outside what I can answer. Best move: leave us a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you. If it is about a payment or an order, mention which product it is (Blueprint, AI Income Machine or Vault) and the email you bought with: payments are processed by JVZoo, so those details help us trace it fast.";
+  var FALLBACK = "That one is outside what I can answer. Best move: leave us a message on the <a href=\"contact.html\">Contact page</a> and we will get back to you. If it is about a payment or an order, mention which product it is (Blueprint, AI Income Machine or Vault) and the email you bought with: payments were processed by a third-party payment processor, so those details help us trace it fast.";
 
   var CHIPS = [
     "Products & prices",
