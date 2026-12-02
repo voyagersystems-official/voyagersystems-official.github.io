@@ -57,24 +57,37 @@
         <input type="email" name="email" id="email" placeholder="Email Address *" required autocomplete="email">
         <input type="tel" name="phone" id="phone" placeholder="Phone Number (optional)" autocomplete="tel">
         <textarea name="message" id="message" placeholder="Your message *" required></textarea>
-        <p class="form-note">Human verification: what is <strong>4 + 5</strong>?</p>
+        <p class="form-note">Quick human check: what is <strong id="captchaQuestion">?</strong></p>
         <input type="number" name="humanAnswer" id="humanAnswer" placeholder="Your answer *" required>
         <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%;margin-top:14px;">Submit Message</button>
       </form>
       <div class="alert alert-ok" id="successMessage">Thank you. We've received your message and will get back to you shortly.</div>
-      <div class="alert alert-err" id="errorMessage">Human verification failed. Please answer correctly (4 + 5 = 9).</div>
+      <div class="alert alert-err" id="errorMessage">That answer is not right. Please try the new question.</div>
       <p class="form-note" style="margin-top:18px;">Your message is delivered through Formspree. See our <a href="privacy.html">Privacy Policy</a> for how your data is handled.</p>
     </div>
   </div>
 </section>
 
 <script>
+  var captchaExpected;
+  function newCaptchaQuestion() {
+    var a = Math.floor(Math.random() * 9) + 1;
+    var b = Math.floor(Math.random() * 9) + 1;
+    var op = Math.random() < 0.5 ? "+" : "\u2212";
+    if (op === "\u2212" && b > a) { var t = a; a = b; b = t; }
+    document.getElementById("captchaQuestion").textContent = a + " " + op + " " + b;
+    document.getElementById("humanAnswer").value = "";
+    captchaExpected = (op === "+") ? a + b : a - b;
+  }
+  newCaptchaQuestion();
+
   document.getElementById("contactForm").addEventListener("submit", function(e){
     e.preventDefault();
-    var humanAnswer = parseInt(document.getElementById("humanAnswer").value);
-    if (humanAnswer !== 9) {
+    var humanAnswer = parseInt(document.getElementById("humanAnswer").value, 10);
+    if (humanAnswer !== captchaExpected) {
       document.getElementById("errorMessage").style.display = "block";
       document.getElementById("successMessage").style.display = "none";
+      newCaptchaQuestion();
       return;
     }
     document.getElementById("errorMessage").style.display = "none";
@@ -85,6 +98,7 @@
     .then(function(response){
       if (response.ok) {
         document.getElementById("contactForm").reset();
+        newCaptchaQuestion();
         document.getElementById("successMessage").style.display = "block";
         submitBtn.textContent = "Submit Message";
         submitBtn.disabled = false;
@@ -169,5 +183,4 @@
 <script src="chat-widget.js" defer></script>
 </body>
 </html>
-
 
