@@ -62,27 +62,27 @@
     },
     {
       keys: ["high-ticket closer", "high ticket", "closer blueprint", "closing", "sales training", "flagship", "the blueprint"],
-      answer: "The High-Ticket Closer Blueprint is our flagship: a complete training system for beginners entering professional sales, with a 90-day plan. One-time payment of $197, instant access after checkout, digital PDF.\n\nGet it here: <a href=\"jvzoo.html\">jvzoo.html</a>"
+      answer: "The High-Ticket Closer Blueprint is our flagship: a complete training system for beginners entering professional sales, with a 90-day plan. Price was $197, digital PDF. This is an outdated edition and access is closed, so it is not available to buy."
     },
     {
       keys: ["ai income machine", "income machine", "make money with ai", "ai tools", "$25", "25 dollars"],
-      answer: "The AI Income Machine is the 2024 no-BS blueprint (an outdated edition): a step-by-step system for getting started with free AI tools, built for beginners with no experience and no startup capital. One-time payment of $25, instant access.\n\nDetails: <a href=\"ai-income-machine.html\">ai-income-machine.html</a>\n\nHeads up: income figures are illustrative examples, not guarantees. See the <a href=\"disclaimer.html\">Earnings Disclaimer</a>."
+      answer: "The AI Income Machine is the 2024 no-BS blueprint (an outdated edition): a step-by-step system for getting started with free AI tools, built for beginners with no experience and no startup capital. Price was $25. This is an outdated edition and access is closed, so it is not available to buy.\n\nHeads up: income figures are illustrative examples, not guarantees. See the <a href=\"disclaimer.html\">Earnings Disclaimer</a>."
     },
     {
       keys: ["execution vault", "the vault", "2026 vault", "$499", "499"],
-      answer: "The 2024 AI Execution Vault is $499, one-time payment with a single-entity internal use license. Full details: <a href=\"vexa-2026-ai-execution-vault.html\">vexa-2026-ai-execution-vault.html</a>"
+      answer: "The 2024 AI Execution Vault was $499 with a single-entity internal use license. This is an outdated edition and access is closed, so it is not available to buy."
     },
     {
       keys: ["product", "what do you sell", "what do you offer", "courses", "course", "offer", "catalog", "buy something", "what can i buy"],
-      answer: "Three products, all one-time payments with instant access:\n\n1. High-Ticket Closer Blueprint - $197 (flagship sales training)\n2. AI Income Machine - $25 (AI side-income system for beginners)\n3. 2024 AI Execution Vault - $499\n\nFull rundown: <a href=\"products.html\">products.html</a>"
+      answer: "Three products, all outdated editions with access closed (not available to buy right now):\n\n1. High-Ticket Closer Blueprint - $197 (flagship sales training)\n2. AI Income Machine - $25 (AI side-income system for beginners)\n3. 2024 AI Execution Vault - $499\n\nSee them on <a href=\"products.html\">products.html</a>."
     },
     {
       keys: ["price", "cost", "how much", "pricing", "expensive", "cheap"],
-      answer: "Current prices, all one-time payments:\n\n- High-Ticket Closer Blueprint: $197\n- AI Income Machine: $25\n- 2024 AI Execution Vault: $499\n\nAll checkouts run through JVZoo's secure checkout with instant access after payment."
+      answer: "Listed prices (all three are outdated editions and access is closed, so none can be bought right now):\n\n- High-Ticket Closer Blueprint: $197\n- AI Income Machine: $25\n- 2024 AI Execution Vault: $499"
     },
     {
       keys: ["how do i pay", "how to pay", "payment method", "payment methods", "credit card", "debit card", "paypal", "checkout", "how to buy", "how do i buy", "purchase", "where do i buy", "buy now"],
-      answer: "Every checkout runs through JVZoo's secure, encrypted checkout. JVZoo (BBC Systems Inc.) is the retailer of record, so your payment is processed by them, not stored by us. It is a one-time payment and you get instant access right after.\n\nPick a product on <a href=\"products.html\">products.html</a> and hit the buy button."
+      answer: "All three products are outdated editions and access is closed, so there is nothing to buy right now. Past purchases were processed by JVZoo (BBC Systems Inc.), the retailer of record. Questions? Leave a message on the <a href=\"contact.html\">Contact page</a>."
     },
     {
       keys: ["payment problem", "payment failed", "declined", "card declined", "charged twice", "double charged", "payment issue", "cant pay", "can't pay", "cannot pay", "wont accept my card", "won't accept", "payment not working", "error at checkout", "trouble paying", "money taken"],
