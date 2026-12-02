@@ -10,8 +10,8 @@
     "padding:12px 18px;cursor:pointer;font-family:'Inter','Segoe UI',Arial,sans-serif;font-size:14px;font-weight:500;",
     "letter-spacing:0.02em;transition:border-color .2s ease,background .2s ease;}",
     "#vexa-chat-launcher:hover{border-color:#3fb56f;background:#181816;}",
-    "#vexa-chat-launcher .vexa-chat-v{width:26px;height:26px;border-radius:2px;background:#3fb56f;color:#12110f;",
-    "display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:15px;}",
+    "#vexa-chat-launcher .vexa-chat-v{width:24px;height:24px;flex:none;background-color:currentColor;",
+    "-webkit-mask:url(logo-1.svg) center/contain no-repeat;mask:url(logo-1.svg) center/contain no-repeat;}",
     "#vexa-chat-launcher .vexa-chat-dot{position:absolute;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;",
     "background:#3fb56f;border:2px solid #0d0d0b;display:none;}",
     "#vexa-chat-launcher.vexa-chat-unread .vexa-chat-dot{display:block;}",
@@ -22,8 +22,8 @@
     "#vexa-chat-panel.vexa-chat-open{display:flex;}",
     "#vexa-chat-panel .vexa-chat-head{display:flex;align-items:center;gap:11px;padding:14px 16px;",
     "border-bottom:1px solid rgba(236,231,222,0.13);background:#141412;}",
-    "#vexa-chat-panel .vexa-chat-head .vexa-chat-v{width:34px;height:34px;border-radius:2px;background:#3fb56f;color:#12110f;",
-    "display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:19px;flex:none;}",
+    "#vexa-chat-panel .vexa-chat-head .vexa-chat-v{width:30px;height:30px;flex:none;background-color:currentColor;",
+    "-webkit-mask:url(logo-1.svg) center/contain no-repeat;mask:url(logo-1.svg) center/contain no-repeat;}",
     "#vexa-chat-panel .vexa-chat-head .vexa-chat-title{font-family:'Fraunces',Georgia,serif;font-size:17px;font-weight:600;line-height:1.2;}",
     "#vexa-chat-panel .vexa-chat-head .vexa-chat-sub{font-size:12px;color:#a29b8f;margin-top:2px;}",
     "#vexa-chat-close{margin-left:auto;background:none;border:none;color:#a29b8f;font-size:22px;line-height:1;cursor:pointer;padding:4px 6px;}",
@@ -179,7 +179,7 @@
     var launcher = el("button", "", "Voy");
     launcher.id = "vexa-chat-launcher";
     launcher.setAttribute("aria-label", "Chat with Voy, the Voyager Systems assistant");
-    launcher.innerHTML = "<span class=\"vexa-chat-v\">V</span><span>Chat with Voy</span><span class=\"vexa-chat-dot\"></span>";
+    launcher.innerHTML = "<span class=\"vexa-chat-v\" aria-hidden=\"true\"></span><span>Chat with Voy</span><span class=\"vexa-chat-dot\"></span>";
 
     var panel = el("div");
     panel.id = "vexa-chat-panel";
@@ -187,7 +187,7 @@
     panel.setAttribute("aria-label", "Voy, Voyager Systems assistant");
 
     var head = el("div", "vexa-chat-head");
-    head.innerHTML = "<div class=\"vexa-chat-v\">V</div><div><div class=\"vexa-chat-title\">Voy</div><div class=\"vexa-chat-sub\">Voyager Systems assistant &middot; replies instantly</div></div>";
+    head.innerHTML = "<div class=\"vexa-chat-v\" aria-hidden=\"true\"></div><div><div class=\"vexa-chat-title\">Voy</div><div class=\"vexa-chat-sub\">Voyager Systems assistant &middot; replies instantly</div></div>";
     var closeBtn = el("button", "", "&times;");
     closeBtn.id = "vexa-chat-close";
     closeBtn.setAttribute("aria-label", "Close chat");
