@@ -66,19 +66,19 @@
     },
     {
       keys: ["ai income machine", "income machine", "make money with ai", "ai tools", "$25", "25 dollars"],
-      answer: "The AI Income Machine is the 2026 no-BS blueprint: a step-by-step system for making $500-$2,000/month using free AI tools, built for beginners with zero experience and zero startup capital. One-time payment of $25, instant access.\n\nDetails: <a href=\"ai-income-machine.html\">ai-income-machine.html</a>\n\nHeads up: income figures are illustrative examples, not guarantees. See the <a href=\"disclaimer.html\">Earnings Disclaimer</a>."
+      answer: "The AI Income Machine is the 2024 no-BS blueprint (an outdated edition): a step-by-step system for getting started with free AI tools, built for beginners with no experience and no startup capital. One-time payment of $25, instant access.\n\nDetails: <a href=\"ai-income-machine.html\">ai-income-machine.html</a>\n\nHeads up: income figures are illustrative examples, not guarantees. See the <a href=\"disclaimer.html\">Earnings Disclaimer</a>."
     },
     {
       keys: ["execution vault", "the vault", "2026 vault", "$499", "499"],
-      answer: "The 2026 AI Execution Vault is $499, one-time payment with a single-entity internal use license. Full details: <a href=\"vexa-2026-ai-execution-vault.html\">vexa-2026-ai-execution-vault.html</a>"
+      answer: "The 2024 AI Execution Vault is $499, one-time payment with a single-entity internal use license. Full details: <a href=\"vexa-2026-ai-execution-vault.html\">vexa-2026-ai-execution-vault.html</a>"
     },
     {
       keys: ["product", "what do you sell", "what do you offer", "courses", "course", "offer", "catalog", "buy something", "what can i buy"],
-      answer: "Three products, all one-time payments with instant access:\n\n1. High-Ticket Closer Blueprint - $197 (flagship sales training)\n2. AI Income Machine - $25 (AI side-income system for beginners)\n3. 2026 AI Execution Vault - $499\n\nFull rundown: <a href=\"products.html\">products.html</a>"
+      answer: "Three products, all one-time payments with instant access:\n\n1. High-Ticket Closer Blueprint - $197 (flagship sales training)\n2. AI Income Machine - $25 (AI side-income system for beginners)\n3. 2024 AI Execution Vault - $499\n\nFull rundown: <a href=\"products.html\">products.html</a>"
     },
     {
       keys: ["price", "cost", "how much", "pricing", "expensive", "cheap"],
-      answer: "Current prices, all one-time payments:\n\n- High-Ticket Closer Blueprint: $197\n- AI Income Machine: $25\n- 2026 AI Execution Vault: $499\n\nAll checkouts run through JVZoo's secure checkout with instant access after payment."
+      answer: "Current prices, all one-time payments:\n\n- High-Ticket Closer Blueprint: $197\n- AI Income Machine: $25\n- 2024 AI Execution Vault: $499\n\nAll checkouts run through JVZoo's secure checkout with instant access after payment."
     },
     {
       keys: ["how do i pay", "how to pay", "payment method", "payment methods", "credit card", "debit card", "paypal", "checkout", "how to buy", "how do i buy", "purchase", "where do i buy", "buy now"],
