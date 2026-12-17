@@ -89,3 +89,56 @@ body > main {
 .skip-link {
   z-index: 40;
 }
+
+/* ---------- phones: thumb-sized targets, no crowding ---------- */
+@media (max-width: 760px) {
+  /* the fixed cookie bar and chat button sit over the page bottom */
+  body {
+    padding-bottom: 104px;
+  }
+
+  .site-header .nav-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 18px;
+  }
+
+  .main-nav a {
+    display: block;
+    padding: 12px 0;
+    min-height: 44px;
+  }
+
+  .btn,
+  a.btn,
+  button.btn {
+    min-height: 48px;
+    padding: 14px 20px;
+    font-size: 0.9rem;
+  }
+
+  .site-footer a {
+    display: inline-block;
+    padding: 8px 0;
+    min-height: 40px;
+  }
+
+  .site-footer h4,
+  .site-footer .footer-head {
+    margin-top: 8px;
+  }
+
+  /* a touch more air in the hero, so the field sits under the copy */
+  .hero {
+    padding-top: 28px;
+  }
+
+  .hero h1 {
+    line-height: 1.08;
+  }
+
+  /* statements read as a plain list, one per row */
+  .vs-pin .vs-step {
+    padding-left: 16px;
+  }
+}
