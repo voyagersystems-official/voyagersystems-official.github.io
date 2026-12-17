@@ -2,8 +2,8 @@
 (function () {
   "use strict";
 
-  /* Maintenance mode: every page redirects to maintenance.html. To bring the site back online, remove this block and commit. */
-  if (!/maintenance\.html$/.test(window.location.pathname)) {
+  /* Maintenance mode: every page redirects to maintenance.html, except when the URL carries ?preview=1, which is for the owner to look at the site while it is closed. To bring the site back online, remove this block and commit. */
+  if (!/maintenance\.html$/.test(window.location.pathname) && !/[?&]preview=1(&|$)/.test(window.location.search)) {
     window.location.replace("/maintenance.html");
     return;
   }
