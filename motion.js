@@ -340,10 +340,13 @@
     if (seqLoading) return;
     seqLoading = true;
     for (var i = 0; i < SHEETS; i++) {
-      var im = new Image();
-      im.decoding = "async";
-      im.src = seqSrc(i);
-      seqImgs[i] = im;
+      (function (k) {
+        var im = new Image();
+        im.decoding = "async";
+        im.onload = function () { paint(); };   /* draw as soon as a sheet arrives, without waiting for a scroll */
+        im.src = seqSrc(k);
+        seqImgs[k] = im;
+      })(i);
     }
   }
 
