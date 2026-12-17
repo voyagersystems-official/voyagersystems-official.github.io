@@ -328,7 +328,7 @@
   var seqC = document.getElementById("vs-seq");
   var seqCtx = seqC && seqC.getContext("2d");
   var SEQ_N = 90, seqImgs = [], seqDrawn = -1, seqLoading = false;
-  var pinOn = false, steps = [], meterBar = null, meterTxt = null;
+  var pinOn = false, steps = [], meterBar = null, meterTxt = null, pinObserver = null;
 
   var SHEET_COLS = 5, SHEET_ROWS = 6, PER_SHEET = SHEET_COLS * SHEET_ROWS;
   var SHEET_W = 900, SHEET_H = 562;
@@ -396,6 +396,7 @@
     var total = pin.offsetHeight - window.innerHeight;
     if (total <= 0) return;
     var p = clamp(-r.top / total, 0, 1);
+    if (!seqLoading) loadSeq();          /* never depend on the observer alone */
     drawSeq(p);
     paintSteps(p);
     if (meterBar) meterBar.style.transform = "translateX(" + (p * 119).toFixed(1) + "px)";
@@ -431,9 +432,10 @@
 
     pinOn = true;
     if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (e) {
+      pinObserver = new IntersectionObserver(function (e) {
         if (e[0].isIntersecting) loadSeq();
-      }, { rootMargin: "150% 0px" }).observe(pin);
+      }, { rootMargin: "150% 0px" });
+      pinObserver.observe(pin);
     } else loadSeq();
   }
 
