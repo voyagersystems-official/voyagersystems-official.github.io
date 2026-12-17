@@ -208,14 +208,21 @@
 
   var camera = new THREE.PerspectiveCamera(45, 1, 0.1, 60);
 
+  function setOpacity() {
+    /* phones: the field sits under the copy, so it stays fainter there */
+    mat.uniforms.uOpacity.value = small ? (light ? 0.34 : 0.48) : (light ? 0.42 : 0.62);
+  }
+
   function applyTheme() {
     light = root.getAttribute("data-theme") === "light";
     mat.uniforms.uColor.value.setHex(light ? 0x121110 : 0xece7de);
     mat.blending = light ? THREE.NormalBlending : THREE.AdditiveBlending;
-    mat.uniforms.uOpacity.value = light ? 0.42 : 0.62;
+    setOpacity();
     lineMat.color.setHex(light ? 0x121110 : 0xece7de);
     mat.needsUpdate = true;
   }
+
+  setOpacity();
 
   /* ---------- scroll ---------- */
   var p = 0, tp = 0, raf = 0, running = false, visible = true;
