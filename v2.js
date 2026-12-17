@@ -41,7 +41,7 @@
 
   var THREE = window.THREE;
   var small = coarseMQ.matches || window.innerWidth < 900;
-  var COUNT = small ? 9000 : 40000;
+  var COUNT = small ? 7000 : 40000;
   stats.points = COUNT;
 
   var renderer;
@@ -245,11 +245,14 @@
   }
   function cameraAt(q) {
     var ang = -0.45 + q * 1.15;
-    var rad = 4.6 - 1.5 * q;
-    /* on wide screens the object sits right of the text column */
-    var off = window.innerWidth > 1000 ? -1.02 : 0;
+    var wide = window.innerWidth > 1000;
+    /* a tall narrow viewport has almost no horizontal field of view, so the
+       object is pulled back and set low, clear of the headline */
+    var rad = (4.6 - 1.5 * q) * (wide ? 1 : 1.75);
+    var off = wide ? -1.02 : 0;
+    var lift = wide ? 0 : 1.25;
     camera.position.set(Math.sin(ang) * rad * 0.72, Math.cos(ang * 0.7) * rad * 0.20, Math.cos(ang) * rad);
-    camera.lookAt(off, 0, 0);
+    camera.lookAt(off, lift, 0);
   }
   function draw(q) {
     var w = weights(q);
@@ -265,7 +268,7 @@
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
-    mat.uniforms.uSize.value = (h / 900) * (small ? 11 : 14) * stats.dpr;
+    mat.uniforms.uSize.value = (h / 900) * (small ? 9 : 14) * stats.dpr;
     draw(p);
   }
 
