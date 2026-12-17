@@ -42,6 +42,7 @@
   var THREE = window.THREE;
   var small = coarseMQ.matches || window.innerWidth < 900;
   var COUNT = small ? 9000 : 40000;
+  stats.points = COUNT;
 
   var renderer;
   try {
@@ -153,7 +154,7 @@
       uWL: { value: 0 },
       uWN: { value: 0 },
       uSize: { value: 26 },
-      uOpacity: { value: 0.55 },
+      uOpacity: { value: 0.62 },
       uColor: { value: new THREE.Color(0xece7de) }
     },
     vertexShader: [
@@ -165,7 +166,8 @@
       "  vec4 mv = modelViewMatrix * vec4(p, 1.0);",
       "  gl_Position = projectionMatrix * mv;",
       "  gl_PointSize = uSize * (0.55 + aR * 0.85) / max(0.45, -mv.z);",
-      "  vFade = 0.40 + aR * 0.60;",
+      "  float dz = clamp((-mv.z - 2.4) / 2.8, 0.0, 1.0);",
+      "  vFade = (0.40 + aR * 0.60) * (1.0 - 0.62 * dz);",
       "}"
     ].join("\n"),
     fragmentShader: [
@@ -210,7 +212,7 @@
     light = root.getAttribute("data-theme") === "light";
     mat.uniforms.uColor.value.setHex(light ? 0x121110 : 0xece7de);
     mat.blending = light ? THREE.NormalBlending : THREE.AdditiveBlending;
-    mat.uniforms.uOpacity.value = light ? 0.5 : 0.55;
+    mat.uniforms.uOpacity.value = light ? 0.42 : 0.62;
     lineMat.color.setHex(light ? 0x121110 : 0xece7de);
     mat.needsUpdate = true;
   }
@@ -256,7 +258,7 @@
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
-    mat.uniforms.uSize.value = (h / 900) * (small ? 20 : 26) * stats.dpr;
+    mat.uniforms.uSize.value = (h / 900) * (small ? 11 : 14) * stats.dpr;
     draw(p);
   }
 
