@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -39,6 +40,7 @@
   </div>
 </header>
 <section class="hero" id="main">
+  <canvas class="vs-core3d" id="vs-core3d" aria-hidden="true"></canvas>
   <div class="inner">
   <span class="eyebrow">AI tools &middot; AI systems &middot; Consultation</span>
   <h1>AI tools, AI systems<br>and consultation</h1>
@@ -124,6 +126,37 @@
   </div>
 </section>
 
+
+<section class="section vs-pin" id="vs-pin" aria-label="How Voyager Systems works">
+  <div class="vs-pin-inner">
+    <div class="vs-pin-stage">
+      <canvas class="vs-seq" id="vs-seq" aria-hidden="true"></canvas>
+    </div>
+    <div class="vs-pin-copy">
+      <div class="vs-step">
+        <span class="vs-step-num">01</span>
+        <h3>AI tools</h3>
+        <p>Practical tools, honestly described.</p>
+      </div>
+      <div class="vs-step">
+        <span class="vs-step-num">02</span>
+        <h3>AI systems</h3>
+        <p>Clear terms, no hype.</p>
+      </div>
+      <div class="vs-step">
+        <span class="vs-step-num">03</span>
+        <h3>Consultation</h3>
+        <p>Ask about consultation.</p>
+      </div>
+      <div class="vs-step">
+        <span class="vs-step-num">04</span>
+        <h3>Fully remote</h3>
+        <p>An online-only business.</p>
+      </div>
+    </div>
+    <div class="vs-pin-meter" aria-hidden="true"><i><b></b></i><span data-vs-meter>000</span></div>
+  </div>
+</section>
 
 <section class="section" id="pricing">
   <div class="container">
@@ -231,6 +264,8 @@
   });
 })();
 </script>
+<canvas class="vs-field" id="vs-field" aria-hidden="true"></canvas>
+<script src="motion.js" defer></script>
 <script src="chat-widget.js" defer></script>
 </body>
 </html>

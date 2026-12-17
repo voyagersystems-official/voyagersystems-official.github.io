@@ -1,0 +1,303 @@
+/* ============================================================
+   Voyager Systems — depth system (preview)
+   1. a fixed field of marks that answers the cursor and the scroll
+   2. a WebGL wireframe core in the hero
+   3. a measured rail on the right edge
+   4. arrivals for every section: rule extends, type masks in,
+      cards stagger
+   Everything switches off completely for prefers-reduced-motion
+   and for the site's own accessibility "Reduce motion" setting.
+   ============================================================ */
+
+:root {
+  --vs-ink: rgba(236, 231, 222, 0.30);
+  --vs-line: rgba(236, 231, 222, 0.13);
+  --vs-soft: rgba(236, 231, 222, 0.06);
+  --vs-ease: cubic-bezier(.2, .7, .2, 1);
+}
+[data-theme="light"] {
+  --vs-ink: rgba(18, 17, 15, 0.32);
+  --vs-line: rgba(18, 17, 15, 0.16);
+  --vs-soft: rgba(18, 17, 15, 0.08);
+}
+
+/* ---------- 1. fixed field ---------- */
+.vs-field {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+/* content sits above the field, its backgrounds below it */
+body > header.site-header,
+body > main,
+body > section,
+body > footer,
+body > div:not(.vs-field) { position: relative; z-index: 1; }
+
+/* ---------- 2. WebGL core ---------- */
+.hero { position: relative; isolation: isolate; }
+.vs-core3d {
+  position: absolute;
+  top: 50%;
+  right: 6%;
+  width: 420px;
+  height: 420px;
+  margin-top: -210px;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+}
+
+/* ---------- annotations ---------- */
+.vs-anno {
+  position: absolute;
+  top: 50%;
+  right: 6%;
+  width: 420px;
+  height: 420px;
+  margin-top: -210px;
+  z-index: -1;
+  pointer-events: none;
+  overflow: visible;
+}
+.vs-anno polyline { fill: none; stroke: var(--vs-ink); stroke-width: 1; }
+.vs-anno circle { fill: var(--vs-ink); }
+.vs-anno text {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  fill: var(--vs-ink);
+}
+
+/* ---------- 3. rail ---------- */
+.vs-rail {
+  position: fixed;
+  top: 50%;
+  right: 18px;
+  height: 220px;
+  width: 1px;
+  margin-top: -110px;
+  background: var(--vs-soft);
+  z-index: 60;
+  pointer-events: none;
+}
+.vs-rail::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 0;
+  bottom: 0;
+  width: 9px;
+  background-image: repeating-linear-gradient(to bottom, var(--vs-line) 0 1px, transparent 1px 22px);
+}
+.vs-rail i {
+  position: absolute;
+  left: -5px;
+  top: 0;
+  width: 11px;
+  height: 1px;
+  background: rgba(236, 231, 222, .75);
+  transform: translateY(0);
+  will-change: transform;
+}
+[data-theme="light"] .vs-rail i { background: rgba(18, 17, 15, .75); }
+
+/* ---------- 4. arrivals, driven by scroll position ---------- */
+:root { --p: 1; }                       /* anything outside a section is simply complete */
+
+html.vs-ready .js-reveal {
+  --cp: clamp(0, calc((var(--p) - var(--vs-i, 0) * 0.06) / 0.6), 1);
+  opacity: var(--cp);
+  transform: translate3d(0, calc((1 - var(--cp)) * 18px), 0);
+  transition: none;
+}
+
+html.vs-ready .js-reveal h1,
+html.vs-ready .js-reveal h2,
+html.vs-ready .js-reveal .kicker,
+html.vs-ready .js-reveal .eyebrow {
+  -webkit-clip-path: inset(0 0 calc((1 - var(--cp)) * 100%) 0);
+  clip-path: inset(0 0 calc((1 - var(--cp)) * 100%) 0);
+  transition: none;
+}
+
+/* every section: a measured rule extends with its progress */
+.section { position: relative; }
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 28px;
+  right: 28px;
+  height: 1px;
+  background: var(--vs-line);
+  transform: scaleX(var(--p, 1));
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+.section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 28px;
+  width: 1px;
+  height: calc(26px * var(--p, 1));
+  background: var(--vs-line);
+  pointer-events: none;
+}
+
+/* the tick strip under each section heading */
+.section-head { position: relative; }
+
+/* ---------- off switches ---------- */
+html.a11y-motion .vs-field,
+html.a11y-motion .vs-core3d,
+html.a11y-motion .vs-rail { display: none !important; }
+html.a11y-motion .js-reveal,
+html.a11y-motion .js-reveal h1,
+html.a11y-motion .js-reveal h2,
+html.a11y-motion .js-reveal .kicker,
+html.a11y-motion .js-reveal .eyebrow {
+  opacity: 1 !important;
+  transform: none !important;
+  -webkit-clip-path: none !important;
+  clip-path: none !important;
+}
+html.a11y-motion .vs-anno { display: none !important; }
+html.a11y-motion .section::before { transform: scaleX(1) !important; }
+html.a11y-motion .section::after { height: 26px !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .vs-field, .vs-core3d, .vs-rail { display: none !important; }
+  .js-reveal, .js-reveal h1, .js-reveal h2, .js-reveal .kicker, .js-reveal .eyebrow {
+    opacity: 1 !important;
+    transform: none !important;
+    -webkit-clip-path: none !important;
+    clip-path: none !important;
+  }
+  .vs-anno { display: none !important; }
+  .section::before { transform: scaleX(1) !important; }
+  .section::after { height: 26px !important; }
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 900px) {
+  .vs-core3d, .vs-anno { display: none; }
+  .vs-rail { display: none; }
+  .section::before, .section::after { left: 22px; right: 22px; }
+}
+
+/* ============================================================
+   5. pinned section: sticky stage + pre-rendered sequence
+   ============================================================ */
+.vs-pin {
+  height: 300vh;
+  padding: 0;
+  border-top: 1px solid var(--vs-line);
+}
+.vs-pin-inner {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+.vs-pin-stage {
+  position: relative;
+  height: 68vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.vs-seq {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.vs-pin-copy { display: grid; }
+.vs-step {
+  grid-area: 1 / 1;
+  align-self: center;
+  opacity: 0;
+  will-change: opacity;
+}
+.vs-step .vs-step-num {
+  display: block;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 9px;
+  letter-spacing: .18em;
+  color: var(--vs-ink);
+  margin-bottom: 14px;
+}
+.vs-step h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.6vw, 2.4rem);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  color: var(--text);
+}
+.vs-step p {
+  margin: 0;
+  max-width: 30ch;
+  color: var(--muted);
+}
+.vs-pin-meter {
+  position: absolute;
+  left: 28px;
+  bottom: 96px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 9px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--vs-ink);
+}
+.vs-pin-meter i {
+  display: block;
+  width: 120px;
+  height: 1px;
+  background: var(--vs-line);
+  position: relative;
+}
+.vs-pin-meter i b {
+  position: absolute;
+  left: 0;
+  top: -2px;
+  height: 5px;
+  width: 1px;
+  background: rgba(236, 231, 222, .8);
+  transform: translateX(0);
+}
+[data-theme="light"] .vs-pin-meter i b { background: rgba(18, 17, 15, .8); }
+
+/* no pin: reduced motion, phones */
+.vs-pin.vs-static { height: auto; padding: 96px 0; }
+.vs-pin.vs-static .vs-pin-inner {
+  position: static;
+  height: auto;
+  display: block;
+}
+.vs-pin.vs-static .vs-pin-stage { height: 52vh; margin-bottom: 32px; }
+.vs-pin.vs-static .vs-pin-copy { display: block; }
+.vs-pin.vs-static .vs-step { opacity: 1; margin-bottom: 34px; }
+.vs-pin.vs-static .vs-pin-meter { display: none; }
+
+@media (max-width: 900px) {
+  .vs-pin-inner { grid-template-columns: 1fr; gap: 0; }
+  .vs-pin-stage { height: 44vh; }
+}
