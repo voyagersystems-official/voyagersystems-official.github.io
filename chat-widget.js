@@ -2,10 +2,14 @@
 (function () {
   "use strict";
 
-  /* Maintenance mode: every page redirects to maintenance.html, except when the URL carries ?preview=1, which is for the owner to look at the site while it is closed. To bring the site back online, remove this block and commit. */
-  if (!/maintenance\.html$/.test(window.location.pathname) && !/[?&]preview=1(&|$)/.test(window.location.search)) {
-    window.location.replace("/maintenance.html");
-    return;
+  /* Maintenance mode: every page redirects to maintenance.html, except the owner's two preview URLs: ?preview=1 shows the homepage, ?preview=2 shows v2.html. To bring the site back online, remove this block and commit. */
+  var vsPath = window.location.pathname, vsSearch = window.location.search;
+  var vsP1 = /[?&]preview=1(&|$)/.test(vsSearch);
+  var vsP2 = /[?&]preview=2(&|$)/.test(vsSearch);
+  var vsOnV2 = /\/v2\.html$/.test(vsPath);
+  if (!/maintenance\.html$/.test(vsPath)) {
+    if (vsP2 && !vsOnV2) { window.location.replace("/v2.html?preview=2"); return; }
+    if (!vsP1 && !(vsP2 && vsOnV2)) { window.location.replace("/maintenance.html"); return; }
   }
 
   var BOT_NAME = "Voy";
