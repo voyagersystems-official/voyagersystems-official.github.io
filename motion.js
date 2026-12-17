@@ -378,12 +378,14 @@
   function paintSteps(p) {
     var n = steps.length;
     if (!n) return;
-    var half = 0.5 / n, band = half * 0.35;
+    var t = p * n;
     for (var i = 0; i < n; i++) {
-      var d = p - (i + 0.5) / n;
-      if (i === 0 && d < 0) d = 0;
-      if (i === n - 1 && d > 0) d = 0;
-      var a = clamp((half - Math.abs(d)) / band, 0, 1);
+      var d = Math.abs(t - (i + 0.5));
+      /* full strength across the middle of the step, a 0.5/0.5 handover at the
+         boundary so two statements cross-fade instead of both going blank */
+      var a = d <= 0.32 ? 1 : Math.max(0.5, 1 - 0.5 * (d - 0.32) / 0.18);
+      if (i === 0 && t < 0.5) a = 1;
+      if (i === n - 1 && t > n - 0.5) a = 1;
       steps[i].style.opacity = a.toFixed(3);
     }
   }
